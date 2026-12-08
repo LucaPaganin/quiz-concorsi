@@ -1,0 +1,125 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Accesso, trasparenza, autocertificazioni
+settimana: 3
+ordine: 3
+domande:
+  - domanda: "Per l'accesso documentale (L. 241/1990) il richiedente deve avere:"
+    opzioni:
+      - Nessun interesse particolare
+      - Un interesse diretto, concreto e attuale, collegato al documento
+      - La cittadinanza italiana
+      - La residenza nel Comune
+    corretta: 2
+    spiegazione: Art. 22, c. 1, lett. b), L. 241/1990.
+  - domanda: "Decorsi inutilmente 30 giorni dalla richiesta di accesso documentale, la richiesta:"
+    opzioni:
+      - Si intende accolta
+      - Si intende respinta
+      - Decade
+      - Viene trasmessa al Garante privacy
+    corretta: 2
+    spiegazione: Art. 25, c. 4, L. 241/1990 (silenzio-rigetto).
+  - domanda: "Contro il diniego di accesso documentale si può ricorrere al TAR entro:"
+    opzioni:
+      - 15 giorni
+      - 30 giorni
+      - 60 giorni
+      - 120 giorni
+    corretta: 2
+    spiegazione: Art. 25, c. 5, L. 241/1990 e art. 116 c.p.a.
+  - domanda: "L'accesso civico generalizzato (art. 5, c. 2, d.lgs. 33/2013) consente:"
+    opzioni:
+      - Solo ai residenti di chiedere atti pubblicati
+      - A chiunque, senza motivazione, di accedere a dati e documenti ulteriori rispetto a quelli da pubblicare
+      - Solo ai giornalisti di accedere agli atti
+      - Agli interessati di accedere solo ai propri dati
+    corretta: 2
+    spiegazione: Introdotto dal d.lgs. 97/2016 (FOIA italiano).
+  - domanda: "L'accesso civico 'semplice' riguarda:"
+    opzioni:
+      - Documenti, informazioni o dati di cui è obbligatoria la pubblicazione, se omessa
+      - Qualsiasi documento detenuto dalla PA
+      - Solo gli atti di gara
+      - Solo i dati personali propri
+    corretta: 1
+    spiegazione: Art. 5, c. 1, d.lgs. 33/2013.
+  - domanda: Entro quanto deve concludersi il procedimento di accesso civico?
+    opzioni:
+      - 10 giorni
+      - 20 giorni
+      - 30 giorni
+      - 60 giorni
+    corretta: 3
+    spiegazione: "Art. 5, c. 6, d.lgs. 33/2013: provvedimento espresso e motivato."
+  - domanda: "In caso di diniego dell'accesso civico, il richiedente può chiedere il riesame a:"
+    opzioni:
+      - Il sindaco
+      - Il responsabile della prevenzione della corruzione e della trasparenza (RPCT)
+      - Il Garante privacy, in via esclusiva
+      - Il prefetto
+    corretta: 2
+    spiegazione: "Art. 5, c. 7, d.lgs. 33/2013: l'RPCT decide entro 20 giorni."
+  - domanda: "I controinteressati all'accesso civico generalizzato possono presentare opposizione entro:"
+    opzioni:
+      - 5 giorni
+      - 10 giorni
+      - 15 giorni
+      - 30 giorni
+    corretta: 2
+    spiegazione: Art. 5, c. 5, d.lgs. 33/2013.
+  - domanda: Per quanto tempo, di regola, restano pubblicati i dati in 'Amministrazione trasparente'?
+    opzioni:
+      - 1 anno
+      - 3 anni
+      - 5 anni dal 1° gennaio dell'anno successivo a quello dell'obbligo
+      - 10 anni
+    corretta: 3
+    spiegazione: Art. 8, c. 3, d.lgs. 33/2013.
+  - domanda: "Il rilascio di dati in formato elettronico in risposta all'accesso civico è:"
+    opzioni:
+      - Sempre a pagamento
+      - Gratuito, salvo il rimborso del costo effettivamente sostenuto per la riproduzione su supporti materiali
+      - Soggetto a bollo
+      - Riservato agli avvocati
+    corretta: 2
+    spiegazione: Art. 5, c. 4, d.lgs. 33/2013.
+  - domanda: "La dichiarazione sostitutiva di certificazione è disciplinata da:"
+    opzioni:
+      - Art. 46 DPR 445/2000
+      - Art. 47 DPR 445/2000
+      - Art. 76 DPR 445/2000
+      - Art. 21 L. 241/1990
+    corretta: 1
+    spiegazione: L'art. 47 disciplina invece la dichiarazione sostitutiva dell'atto di notorietà.
+  - domanda: "Chi rende dichiarazioni mendaci in un'autocertificazione:"
+    opzioni:
+      - Non subisce conseguenze
+      - È punito ai sensi del codice penale e delle leggi speciali e decade dai benefici ottenuti
+      - Paga solo una sanzione amministrativa
+      - Deve ripresentare la domanda
+    corretta: 2
+    spiegazione: Artt. 75 (decadenza) e 76 (sanzioni penali) DPR 445/2000.
+  - domanda: "I controlli sulle dichiarazioni sostitutive da parte delle amministrazioni:"
+    opzioni:
+      - Sono vietati
+      - Sono effettuati anche a campione e in tutti i casi di ragionevole dubbio
+      - Riguardano solo i cittadini stranieri
+      - Sono svolti esclusivamente dalla Guardia di Finanza
+    corretta: 2
+    spiegazione: Art. 71 DPR 445/2000.
+  - domanda: "I certificati rilasciati dalla PA da produrre ai privati devono riportare la dicitura:"
+    opzioni:
+      - "'Valido solo per uso interno'"
+      - "'Il presente certificato non può essere prodotto agli organi della pubblica amministrazione o ai privati gestori di pubblici servizi'"
+      - "'Copia conforme'"
+      - "'Esente da bollo'"
+    corretta: 2
+    spiegazione: "Art. 40, c. 02, DPR 445/2000 (L. 183/2011): nei rapporti con la PA si usano le autocertificazioni."
+  - domanda: "Salvo diverse disposizioni, i certificati che attestano stati e fatti modificabili hanno validità di:"
+    opzioni:
+      - 3 mesi
+      - 6 mesi
+      - 1 anno
+      - Illimitata
+    corretta: 2
+    spiegazione: Art. 41 DPR 445/2000; quelli su stati non modificabili hanno validità illimitata.

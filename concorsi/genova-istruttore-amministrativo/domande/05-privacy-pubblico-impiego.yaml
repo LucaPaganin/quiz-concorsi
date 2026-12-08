@@ -1,0 +1,117 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Privacy e pubblico impiego
+settimana: 5
+ordine: 5
+domande:
+  - domanda: Da quando si applica il Regolamento (UE) 2016/679 (GDPR)?
+    opzioni:
+      - 1° gennaio 2016
+      - 25 maggio 2018
+      - 4 maggio 2016
+      - 1° gennaio 2020
+    corretta: 2
+    spiegazione: Art. 99 GDPR.
+  - domanda: "La violazione di dati personali (data breach) va notificata al Garante, se possibile, entro:"
+    opzioni:
+      - 24 ore
+      - 48 ore
+      - 72 ore
+      - 30 giorni
+    corretta: 3
+    spiegazione: Art. 33 GDPR.
+  - domanda: "Per le autorità e gli organismi pubblici, la nomina del Responsabile della protezione dei dati (DPO) è:"
+    opzioni:
+      - Facoltativa
+      - Obbligatoria
+      - Vietata
+      - Richiesta solo sopra 250 dipendenti
+    corretta: 2
+    spiegazione: Art. 37, par. 1, lett. a), GDPR.
+  - domanda: Quale NON è un principio del trattamento previsto dall'art. 5 GDPR?
+    opzioni:
+      - Minimizzazione dei dati
+      - Limitazione della conservazione
+      - Massimizzazione della raccolta
+      - Integrità e riservatezza
+    corretta: 3
+    spiegazione: "Art. 5 GDPR: liceità, correttezza e trasparenza; limitazione della finalità; minimizzazione; esattezza; limitazione della conservazione; integrità e riservatezza; responsabilizzazione."
+  - domanda: "La base giuridica tipica dei trattamenti svolti da un Comune è:"
+    opzioni:
+      - Il consenso dell'interessato
+      - L'esecuzione di un compito di interesse pubblico o connesso all'esercizio di pubblici poteri
+      - Il legittimo interesse del titolare
+      - Il contratto di lavoro
+    corretta: 2
+    spiegazione: Art. 6, par. 1, lett. e), GDPR e art. 2-ter d.lgs. 196/2003.
+  - domanda: "I dati relativi alla salute rientrano tra:"
+    opzioni:
+      - I dati comuni
+      - Le categorie particolari di dati (art. 9 GDPR)
+      - I dati giudiziari
+      - I dati anonimi
+    corretta: 2
+    spiegazione: I dati relativi a condanne penali e reati sono disciplinati dall'art. 10 GDPR.
+  - domanda: "Il diritto all'oblio è previsto da:"
+    opzioni:
+      - Art. 15 GDPR
+      - Art. 17 GDPR
+      - Art. 33 GDPR
+      - Art. 97 Cost.
+    corretta: 2
+    spiegazione: Art. 17 GDPR (diritto alla cancellazione). L'art. 15 è il diritto di accesso.
+  - domanda: "Il titolare deve rispondere alle richieste dell'interessato entro:"
+    opzioni:
+      - 10 giorni
+      - Un mese, prorogabile di due mesi
+      - 90 giorni
+      - Un anno
+    corretta: 2
+    spiegazione: Art. 12, par. 3, GDPR.
+  - domanda: "Il d.lgs. 196/2003 (Codice privacy) è stato adeguato al GDPR da:"
+    opzioni:
+      - D.lgs. 101/2018
+      - L. 190/2012
+      - D.lgs. 33/2013
+      - DL 80/2021
+    corretta: 1
+    spiegazione: Il testo originario del 2003 è in larga parte superato.
+  - domanda: "Secondo il d.lgs. 165/2001, agli organi di governo spettano:"
+    opzioni:
+      - La gestione finanziaria e tecnica
+      - Le funzioni di indirizzo politico-amministrativo e il controllo dei risultati
+      - La firma dei contratti
+      - La gestione del personale
+    corretta: 2
+    spiegazione: Art. 4 d.lgs. 165/2001; ai dirigenti spetta la gestione.
+  - domanda: "Secondo l'art. 97 della Costituzione, agli impieghi nelle pubbliche amministrazioni si accede:"
+    opzioni:
+      - Per chiamata diretta
+      - Mediante concorso, salvo i casi stabiliti dalla legge
+      - Per anzianità
+      - Per sorteggio
+    corretta: 2
+    spiegazione: Art. 97, ultimo comma, Cost.
+  - domanda: "Il dipendente pubblico può svolgere incarichi retribuiti extra-istituzionali:"
+    opzioni:
+      - Liberamente
+      - Solo se previamente autorizzato dall'amministrazione
+      - Mai
+      - Solo nel fine settimana senza autorizzazione
+    corretta: 2
+    spiegazione: Art. 53 d.lgs. 165/2001.
+  - domanda: "Per le infrazioni di minore gravità punite con il rimprovero verbale è competente:"
+    opzioni:
+      - L'Ufficio per i procedimenti disciplinari
+      - Il responsabile della struttura presso cui presta servizio il dipendente
+      - Il sindaco
+      - Il giudice del lavoro
+    corretta: 2
+    spiegazione: Art. 55-bis, c. 1, d.lgs. 165/2001; per le altre sanzioni è competente l'UPD.
+  - domanda: "Nel CCNL Funzioni Locali, il profilo di istruttore amministrativo è inquadrato nell'area:"
+    opzioni:
+      - Degli Operatori esperti
+      - Degli Istruttori
+      - Dei Funzionari e dell'Elevata qualificazione
+      - Della dirigenza
+    corretta: 2
+    spiegazione: "Le aree sono: Operatori, Operatori esperti, Istruttori, Funzionari e EQ (ex categoria C per gli istruttori)."

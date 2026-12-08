@@ -1,0 +1,133 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Contabilità degli enti locali
+settimana: 6
+ordine: 6
+domande:
+  - domanda: "L'esercizio finanziario degli enti locali:"
+    opzioni:
+      - Va dal 1° luglio al 30 giugno
+      - Coincide con l'anno solare
+      - Dura due anni
+      - È stabilito dallo statuto
+    corretta: 2
+    spiegazione: Art. 162 TUEL.
+  - domanda: "Il bilancio di previsione finanziario è deliberato entro il:"
+    opzioni:
+      - 31 luglio
+      - 30 settembre
+      - 31 dicembre dell'anno precedente
+      - 30 aprile
+    corretta: 3
+    spiegazione: Art. 151, c. 1, TUEL; riguarda almeno un triennio. Il termine può essere differito con decreto ministeriale.
+  - domanda: "Il Documento unico di programmazione (DUP) è presentato dalla giunta al consiglio entro il:"
+    opzioni:
+      - 31 gennaio
+      - 30 aprile
+      - 31 luglio
+      - 15 novembre
+    corretta: 3
+    spiegazione: Art. 170 TUEL.
+  - domanda: "Le fasi dell'entrata sono:"
+    opzioni:
+      - Impegno, liquidazione, pagamento
+      - Accertamento, riscossione, versamento
+      - Previsione, accertamento, impegno
+      - Ordinazione e pagamento
+    corretta: 2
+    spiegazione: Art. 178 TUEL.
+  - domanda: "Le fasi della spesa sono:"
+    opzioni:
+      - Accertamento, riscossione, versamento
+      - Impegno, liquidazione, ordinazione, pagamento
+      - Impegno e versamento
+      - Liquidazione e accertamento
+    corretta: 2
+    spiegazione: Art. 182 TUEL.
+  - domanda: "Il rendiconto della gestione è approvato dal consiglio entro il:"
+    opzioni:
+      - 31 dicembre
+      - 30 aprile dell'anno successivo
+      - 31 luglio
+      - 30 giugno
+    corretta: 2
+    spiegazione: Art. 227 TUEL.
+  - domanda: "Il Piano esecutivo di gestione (PEG) è approvato:"
+    opzioni:
+      - Dal consiglio, insieme al bilancio
+      - Dalla giunta, entro 20 giorni dall'approvazione del bilancio
+      - Dai dirigenti
+      - Dal revisore
+    corretta: 2
+    spiegazione: Art. 169 TUEL.
+  - domanda: "Durante l'esercizio provvisorio, le spese correnti possono essere impegnate mensilmente nel limite di:"
+    opzioni:
+      - Un dodicesimo degli stanziamenti
+      - Un sesto degli stanziamenti
+      - Nessun limite
+      - Metà dello stanziamento
+    corretta: 1
+    spiegazione: Art. 163 TUEL, con esclusione delle spese non frazionabili.
+  - domanda: "Secondo il principio della competenza finanziaria potenziata, le obbligazioni sono registrate quando sorgono e imputate:"
+    opzioni:
+      - All'esercizio in cui sono state deliberate
+      - All'esercizio in cui vengono a scadenza
+      - Sempre all'ultimo anno del triennio
+      - All'anno del pagamento effettivo
+    corretta: 2
+    spiegazione: D.lgs. 118/2011, allegato 4/2.
+  - domanda: "I residui passivi sono:"
+    opzioni:
+      - Entrate accertate e non riscosse
+      - Spese impegnate e non pagate
+      - Spese non impegnate
+      - Entrate non accertate
+    corretta: 2
+    spiegazione: I residui attivi sono invece le entrate accertate e non riscosse.
+  - domanda: "Il fondo di riserva è iscritto in bilancio in misura compresa tra:"
+    opzioni:
+      - 0,30% e 2% delle spese correnti
+      - 1% e 5% delle entrate
+      - 5% e 10% delle spese
+      - 0% e 1% delle spese in conto capitale
+    corretta: 1
+    spiegazione: Art. 166 TUEL.
+  - domanda: "Il fondo crediti di dubbia esigibilità (FCDE) serve a:"
+    opzioni:
+      - Finanziare nuove spese
+      - Accantonare risorse a fronte di entrate di difficile riscossione
+      - Pagare i revisori
+      - Remunerare il tesoriere
+    corretta: 2
+    spiegazione: D.lgs. 118/2011, allegato 4/2.
+  - domanda: "Il consiglio verifica la salvaguardia degli equilibri di bilancio almeno una volta l'anno entro il:"
+    opzioni:
+      - 31 gennaio
+      - 30 aprile
+      - 31 luglio
+      - 31 dicembre
+    corretta: 3
+    spiegazione: Art. 193 TUEL.
+  - domanda: Chi appone il visto di regolarità contabile attestante la copertura finanziaria sugli atti che comportano impegni di spesa?
+    opzioni:
+      - Il sindaco
+      - Il responsabile del servizio finanziario
+      - Il segretario comunale
+      - Il tesoriere
+    corretta: 2
+    spiegazione: Art. 151, c. 4, e art. 183, c. 7, TUEL.
+  - domanda: "Nei Comuni con più di 15.000 abitanti, la revisione economico-finanziaria è affidata a:"
+    opzioni:
+      - Un revisore unico
+      - Un collegio di tre membri
+      - Alla Corte dei conti
+      - Al segretario comunale
+    corretta: 2
+    spiegazione: Art. 234 TUEL; i revisori sono estratti a sorte da un elenco regionale.
+  - domanda: "Si ha dissesto finanziario quando l'ente:"
+    opzioni:
+      - Chiude l'anno con un piccolo disavanzo
+      - Non può garantire funzioni e servizi indispensabili o ha debiti liquidi ed esigibili non fronteggiabili con i mezzi ordinari
+      - Non approva il PEG
+      - Ritarda un pagamento
+    corretta: 2
+    spiegazione: Art. 244 TUEL.

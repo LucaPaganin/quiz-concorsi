@@ -1,0 +1,124 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Logica
+ordine: 99
+domande:
+  - domanda: "Completa la serie: 2, 6, 12, 20, 30, ?"
+    opzioni:
+      - "40"
+      - "42"
+      - "44"
+      - "36"
+    corretta: 2
+    spiegazione: "Le differenze crescono di 2: +4, +6, +8, +10, +12."
+  - domanda: "Completa la serie: 1, 1, 2, 3, 5, 8, ?"
+    opzioni:
+      - "11"
+      - "12"
+      - "13"
+      - "15"
+    corretta: 3
+    spiegazione: Ogni termine è la somma dei due precedenti (5 + 8 = 13).
+  - domanda: "Completa la serie di lettere: A, C, F, J, ?"
+    opzioni:
+      - N
+      - O
+      - P
+      - M
+    corretta: 2
+    spiegazione: "Posizioni 1, 3, 6, 10, 15: si aggiunge 2, 3, 4, 5. La 15a lettera dell'alfabeto inglese a 26 lettere è O."
+  - domanda: Qual è la negazione di 'Tutti i dipendenti sono puntuali'?
+    opzioni:
+      - Nessun dipendente è puntuale
+      - Almeno un dipendente non è puntuale
+      - Tutti i dipendenti sono in ritardo
+      - Alcuni dipendenti sono puntuali
+    corretta: 2
+    spiegazione: La negazione di 'tutti' è 'almeno uno non'.
+  - domanda: "'Se piove, Marco prende l'ombrello.' Marco non ha preso l'ombrello. Quindi:"
+    opzioni:
+      - Piove
+      - Non piove
+      - Non si può dire nulla
+      - Marco è uscito
+    corretta: 2
+    spiegazione: "Modus tollens: se A implica B e B è falso, A è falso."
+  - domanda: "'Se piove, Marco prende l'ombrello.' Marco ha preso l'ombrello. Quindi:"
+    opzioni:
+      - Piove certamente
+      - Non piove
+      - Non si può concludere se piova o no
+      - Marco è uscito di casa
+    corretta: 3
+    spiegazione: Affermare il conseguente non permette di concludere nulla sull'antecedente.
+  - domanda: Tutti gli A sono B. Alcuni B sono C. Quale conclusione è certa?
+    opzioni:
+      - Alcuni A sono C
+      - Nessun A è C
+      - Tutti i C sono A
+      - Nessuna di queste conclusioni è certa
+    corretta: 4
+    spiegazione: I B che sono C potrebbero non essere A.
+  - domanda: "Un prezzo aumenta del 20% e poi diminuisce del 20%. Rispetto all'inizio è:"
+    opzioni:
+      - Uguale
+      - Diminuito del 4%
+      - Aumentato del 4%
+      - Diminuito del 2%
+    corretta: 2
+    spiegazione: 1,2 × 0,8 = 0,96.
+  - domanda: 3 operai finiscono un lavoro in 6 giorni. In quanti giorni lo finiscono 2 operai allo stesso ritmo?
+    opzioni:
+      - "4"
+      - "8"
+      - "9"
+      - "12"
+    corretta: 3
+    spiegazione: Lavoro totale 18 giornate-uomo; 18 / 2 = 9.
+  - domanda: "Libro sta a pagina come treno sta a:"
+    opzioni:
+      - Binario
+      - Stazione
+      - Vagone
+      - Biglietto
+    corretta: 3
+    spiegazione: Relazione tutto-parte.
+  - domanda: "La media di 5 numeri è 8. Aggiungendo il numero 14, la nuova media è:"
+    opzioni:
+      - 8,5
+      - "9"
+      - "10"
+      - "11"
+    corretta: 2
+    spiegazione: (40 + 14) / 6 = 9.
+  - domanda: 5 persone si stringono la mano tutte tra loro una sola volta. Quante strette di mano ci sono?
+    opzioni:
+      - "5"
+      - "10"
+      - "20"
+      - "25"
+    corretta: 2
+    spiegazione: 5 × 4 / 2 = 10.
+  - domanda: Un articolo da 80 euro è scontato del 25%. Quanto costa?
+    opzioni:
+      - 55 euro
+      - 60 euro
+      - 65 euro
+      - 20 euro
+    corretta: 2
+    spiegazione: 80 × 0,75 = 60.
+  - domanda: Quale affermazione è equivalente a 'Nessun gatto è un cane'?
+    opzioni:
+      - Alcuni cani sono gatti
+      - Nessun cane è un gatto
+      - Tutti i cani sono gatti
+      - Alcuni gatti non sono cani
+    corretta: 2
+    spiegazione: La proposizione universale negativa si può invertire.
+  - domanda: Che angolo formano le lancette dell'orologio alle 3:00?
+    opzioni:
+      - 45°
+      - 90°
+      - 120°
+      - 180°
+    corretta: 2
+    spiegazione: Ogni ora corrisponde a 30°; 3 × 30 = 90.

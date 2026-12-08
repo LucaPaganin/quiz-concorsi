@@ -1,0 +1,149 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Atti e procedimento (L. 241/1990)
+settimana: 2
+ordine: 2
+domande:
+  - domanda: "Secondo l'art. 1 della L. 241/1990, l'attività amministrativa è retta da criteri di:"
+    opzioni:
+      - Economicità, efficacia, imparzialità, pubblicità e trasparenza
+      - Redditività, efficienza e riservatezza
+      - Discrezionalità assoluta e segretezza
+      - Profitto, rapidità e autonomia
+    corretta: 1
+    spiegazione: Art. 1, c. 1, L. 241/1990.
+  - domanda: "In assenza di un termine diverso fissato da legge o regolamento, il procedimento deve concludersi entro:"
+    opzioni:
+      - 30 giorni
+      - 60 giorni
+      - 90 giorni
+      - 120 giorni
+    corretta: 1
+    spiegazione: Art. 2, c. 2, L. 241/1990.
+  - domanda: "I termini fissati dalle amministrazioni per i propri procedimenti non possono, di regola, superare:"
+    opzioni:
+      - 60 giorni
+      - 90 giorni
+      - 180 giorni
+      - 1 anno
+    corretta: 2
+    spiegazione: Art. 2, c. 3. Fino a 180 giorni solo in casi particolari (c. 4).
+  - domanda: "L'obbligo di motivazione NON si applica:"
+    opzioni:
+      - Ai provvedimenti di diniego
+      - Agli atti normativi e a quelli a contenuto generale
+      - Ai provvedimenti concessori
+      - Ai provvedimenti sanzionatori
+    corretta: 2
+    spiegazione: Art. 3, c. 2, L. 241/1990.
+  - domanda: Se non è stato assegnato un responsabile del procedimento, chi è considerato responsabile?
+    opzioni:
+      - Il sindaco
+      - Il funzionario preposto all'unità organizzativa competente
+      - Il segretario comunale
+      - "Nessuno: il procedimento è nullo"
+    corretta: 2
+    spiegazione: Art. 5, c. 2, L. 241/1990.
+  - domanda: "Con il preavviso di rigetto (art. 10-bis), gli istanti possono presentare osservazioni entro:"
+    opzioni:
+      - 5 giorni
+      - 10 giorni
+      - 15 giorni
+      - 30 giorni
+    corretta: 2
+    spiegazione: Art. 10-bis L. 241/1990.
+  - domanda: "Gli accordi integrativi o sostitutivi del provvedimento (art. 11) devono essere stipulati:"
+    opzioni:
+      - Anche oralmente
+      - Per atto scritto, a pena di nullità
+      - Solo davanti a un notaio
+      - Con delibera del consiglio
+    corretta: 2
+    spiegazione: Art. 11, c. 2, L. 241/1990.
+  - domanda: "La conferenza di servizi decisoria si svolge di regola in forma:"
+    opzioni:
+      - Simultanea e in presenza
+      - Semplificata e in modalità asincrona
+      - Solo telematica sincrona
+      - Riservata
+    corretta: 2
+    spiegazione: Art. 14-bis L. 241/1990 (d.lgs. 127/2016; termini ridotti dal DL 19/2026).
+  - domanda: "Con la SCIA, l'attività può essere iniziata:"
+    opzioni:
+      - Dopo 30 giorni dalla presentazione
+      - Dalla data di presentazione della segnalazione
+      - Dopo l'autorizzazione espressa
+      - Dopo 60 giorni
+    corretta: 2
+    spiegazione: Art. 19 L. 241/1990. L'amministrazione può vietare la prosecuzione entro 60 giorni (30 in materia edilizia).
+  - domanda: "Il silenzio-assenso dell'art. 20 NON si applica, tra l'altro, agli atti riguardanti:"
+    opzioni:
+      - Le licenze commerciali ordinarie
+      - L'ambiente, il patrimonio culturale e la salute
+      - Tutte le istanze dei privati
+      - I permessi di parcheggio
+    corretta: 2
+    spiegazione: Art. 20, c. 4, L. 241/1990.
+  - domanda: "I provvedimenti limitativi della sfera giuridica dei privati acquistano efficacia:"
+    opzioni:
+      - Con l'adozione
+      - Con la comunicazione al destinatario
+      - Dopo 30 giorni
+      - Con la pubblicazione in Gazzetta Ufficiale
+    corretta: 2
+    spiegazione: Art. 21-bis L. 241/1990.
+  - domanda: "La revoca del provvedimento (art. 21-quinquies) è possibile:"
+    opzioni:
+      - Solo per vizi di legittimità
+      - Per sopravvenuti motivi di pubblico interesse, mutamento della situazione di fatto o nuova valutazione dell'interesse pubblico originario
+      - Solo su richiesta del giudice
+      - Solo entro 10 giorni
+    corretta: 2
+    spiegazione: Art. 21-quinquies. Se la revoca danneggia i soggetti interessati è dovuto un indennizzo.
+  - domanda: Quale vizio rende il provvedimento NULLO (art. 21-septies)?
+    opzioni:
+      - L'eccesso di potere
+      - L'incompetenza relativa
+      - Il difetto assoluto di attribuzione
+      - La violazione di legge
+    corretta: 3
+    spiegazione: "Nullità: mancanza di elementi essenziali, difetto assoluto di attribuzione, violazione o elusione del giudicato, altri casi previsti dalla legge."
+  - domanda: "I vizi che rendono il provvedimento ANNULLABILE sono:"
+    opzioni:
+      - Violazione di legge, eccesso di potere, incompetenza
+      - Solo il difetto assoluto di attribuzione
+      - Mancanza di firma e di data
+      - Inopportunità e inefficienza
+    corretta: 1
+    spiegazione: Art. 21-octies, c. 1, L. 241/1990.
+  - domanda: "L'annullamento d'ufficio di un provvedimento di autorizzazione o di attribuzione di vantaggi economici deve avvenire entro un termine non superiore a:"
+    opzioni:
+      - 3 mesi
+      - 6 mesi
+      - 12 mesi
+      - 5 anni
+    corretta: 3
+    spiegazione: Art. 21-nonies, c. 1, nel testo vigente (12 mesi dal DL 77/2021).
+  - domanda: "Un provvedimento vincolato adottato in violazione di norme sul procedimento o sulla forma, il cui contenuto non avrebbe potuto essere diverso:"
+    opzioni:
+      - È nullo
+      - Non è annullabile
+      - È inesistente
+      - Deve sempre essere revocato
+    corretta: 2
+    spiegazione: Art. 21-octies, c. 2, L. 241/1990.
+  - domanda: Quale dei seguenti è un elemento ACCIDENTALE del provvedimento amministrativo?
+    opzioni:
+      - Il soggetto
+      - La forma
+      - La condizione
+      - L'oggetto
+    corretta: 3
+    spiegazione: "Elementi accidentali: termine, condizione, onere (modo). Gli altri sono elementi essenziali."
+  - domanda: "In caso di inerzia nella conclusione del procedimento, il privato può rivolgersi:"
+    opzioni:
+      - Al titolare del potere sostitutivo
+      - Solo al TAR
+      - Al prefetto
+      - Al difensore civico regionale soltanto
+    corretta: 1
+    spiegazione: "Art. 2, c. 9-bis e 9-ter, L. 241/1990: il sostituto conclude il procedimento in un termine pari alla metà di quello originario."

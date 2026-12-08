@@ -1,0 +1,141 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Ordinamento enti locali
+settimana: 1
+ordine: 1
+domande:
+  - domanda: "Secondo l'art. 114 della Costituzione, la Repubblica è costituita da:"
+    opzioni:
+      - Stato, Regioni, Province e Comuni
+      - Comuni, Province, Città metropolitane, Regioni e Stato
+      - Stato e Regioni
+      - Stato, Regioni e Comuni
+    corretta: 2
+    spiegazione: "Art. 114 Cost. (testo riformato dalla L. cost. 3/2001): l'elenco parte dai Comuni e include le Città metropolitane."
+  - domanda: "Secondo l'art. 118 Cost., le funzioni amministrative sono attribuite in via generale:"
+    opzioni:
+      - Allo Stato
+      - Alle Regioni
+      - Ai Comuni, salvo che siano conferite a livelli superiori per assicurarne l'esercizio unitario
+      - Alle Province
+    corretta: 3
+    spiegazione: "Art. 118 Cost.: principi di sussidiarietà, differenziazione e adeguatezza."
+  - domanda: Quali sono gli organi di governo del Comune secondo il TUEL?
+    opzioni:
+      - Consiglio, giunta e sindaco
+      - Sindaco, segretario e consiglio
+      - Consiglio, giunta e dirigenti
+      - Sindaco e giunta
+    corretta: 1
+    spiegazione: Art. 36 TUEL.
+  - domanda: "Lo statuto comunale è approvato dal consiglio, in prima votazione, con il voto favorevole:"
+    opzioni:
+      - Della maggioranza semplice dei presenti
+      - Della maggioranza assoluta dei consiglieri assegnati
+      - Dei due terzi dei consiglieri assegnati
+      - Dell'unanimità dei presenti
+    corretta: 3
+    spiegazione: Art. 6, c. 4, TUEL. Se non si raggiunge, si ripete la votazione in successive sedute entro 30 giorni e basta per due volte la maggioranza assoluta.
+  - domanda: Chi approva il regolamento sull'ordinamento degli uffici e dei servizi?
+    opzioni:
+      - Il consiglio comunale
+      - La giunta, nel rispetto dei criteri generali stabiliti dal consiglio
+      - Il sindaco
+      - Il segretario comunale
+    corretta: 2
+    spiegazione: Art. 48, c. 3, TUEL.
+  - domanda: Chi è l'organo responsabile dell'amministrazione del Comune?
+    opzioni:
+      - Il segretario comunale
+      - Il presidente del consiglio
+      - Il sindaco
+      - Il direttore generale
+    corretta: 3
+    spiegazione: Art. 50, c. 1, TUEL.
+  - domanda: Quanto dura il mandato del sindaco e del consiglio comunale?
+    opzioni:
+      - 4 anni
+      - 5 anni
+      - 6 anni
+      - 3 anni
+    corretta: 2
+    spiegazione: Art. 51 TUEL.
+  - domanda: "Le ordinanze contingibili e urgenti in caso di emergenze sanitarie o di igiene pubblica a carattere esclusivamente locale sono adottate:"
+    opzioni:
+      - Dal prefetto
+      - Dalla giunta
+      - Dal sindaco, quale rappresentante della comunità locale
+      - Dal dirigente del settore
+    corretta: 3
+    spiegazione: Art. 50, c. 5, TUEL.
+  - domanda: "In materia di tenuta dei registri di stato civile e di popolazione, il sindaco agisce come:"
+    opzioni:
+      - Rappresentante della comunità locale
+      - Ufficiale del Governo
+      - Organo della Regione
+      - Delegato del consiglio
+    corretta: 2
+    spiegazione: Art. 54, c. 3, TUEL.
+  - domanda: "La mozione di sfiducia nei confronti del sindaco deve essere sottoscritta da almeno:"
+    opzioni:
+      - Un terzo dei consiglieri assegnati
+      - Due quinti dei consiglieri assegnati
+      - La metà dei consiglieri presenti
+      - Un quinto dei consiglieri assegnati
+    corretta: 2
+    spiegazione: "Art. 52 TUEL: approvata per appello nominale a maggioranza assoluta dei componenti, discussa non prima di 10 e non oltre 30 giorni dalla presentazione."
+  - domanda: Quale organo ha una competenza residuale per gli atti non riservati dalla legge al consiglio e non di competenza del sindaco o dei dirigenti?
+    opzioni:
+      - Il segretario
+      - La giunta
+      - Il consiglio
+      - Il collegio dei revisori
+    corretta: 2
+    spiegazione: Art. 48, c. 2, TUEL.
+  - domanda: "Il bilancio di previsione del Comune è approvato:"
+    opzioni:
+      - Dalla giunta
+      - Dal sindaco
+      - Dal consiglio
+      - Dal responsabile del servizio finanziario
+    corretta: 3
+    spiegazione: "Art. 42, c. 2, lett. b), TUEL: bilanci e rendiconto sono atti fondamentali del consiglio."
+  - domanda: Chi nomina i responsabili degli uffici e dei servizi e attribuisce gli incarichi dirigenziali?
+    opzioni:
+      - Il consiglio
+      - La giunta
+      - Il sindaco
+      - Il segretario comunale
+    corretta: 3
+    spiegazione: Art. 50, c. 10, TUEL.
+  - domanda: A chi spetta la gestione amministrativa, finanziaria e tecnica nel Comune?
+    opzioni:
+      - Agli organi di governo
+      - Ai dirigenti
+      - Al consiglio
+      - Ai consiglieri delegati
+    corretta: 2
+    spiegazione: "Art. 107 TUEL: separazione tra indirizzo politico e gestione."
+  - domanda: "Il segretario comunale è nominato:"
+    opzioni:
+      - Dal prefetto
+      - Dal consiglio comunale
+      - Dal sindaco, da cui dipende funzionalmente
+      - Dal Ministero dell'interno
+    corretta: 3
+    spiegazione: "Artt. 97 e 99 TUEL: scelto tra gli iscritti all'albo."
+  - domanda: Per quanti giorni consecutivi sono pubblicate all'albo pretorio le deliberazioni comunali?
+    opzioni:
+      - "10"
+      - "15"
+      - "30"
+      - "60"
+    corretta: 2
+    spiegazione: Art. 124 TUEL.
+  - domanda: "Una deliberazione non dichiarata immediatamente eseguibile diventa esecutiva:"
+    opzioni:
+      - Il giorno stesso dell'adozione
+      - Dopo il decimo giorno dalla pubblicazione
+      - Dopo il quindicesimo giorno dalla pubblicazione
+      - Dopo il controllo del prefetto
+    corretta: 2
+    spiegazione: Art. 134, c. 3, TUEL. L'immediata eseguibilità richiede il voto della maggioranza dei componenti (c. 4).

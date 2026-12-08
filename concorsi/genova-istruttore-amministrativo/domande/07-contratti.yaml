@@ -1,0 +1,125 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Codice dei contratti (d.lgs. 36/2023)
+settimana: 7
+ordine: 7
+domande:
+  - domanda: Qual è il primo principio enunciato dal d.lgs. 36/2023 (art. 1)?
+    opzioni:
+      - Principio di rotazione
+      - Principio del risultato
+      - Principio di concorrenza
+      - Principio di pubblicità
+    corretta: 2
+    spiegazione: Art. 1 d.lgs. 36/2023; seguono il principio della fiducia (art. 2) e dell'accesso al mercato (art. 3).
+  - domanda: "L'affidamento diretto di lavori è consentito per importi inferiori a:"
+    opzioni:
+      - 40.000 euro
+      - 140.000 euro
+      - 150.000 euro
+      - 1.000.000 euro
+    corretta: 3
+    spiegazione: Art. 50, c. 1, lett. a), d.lgs. 36/2023.
+  - domanda: "L'affidamento diretto di servizi e forniture (compresi servizi di ingegneria e architettura) è consentito per importi inferiori a:"
+    opzioni:
+      - 40.000 euro
+      - 140.000 euro
+      - 150.000 euro
+      - 221.000 euro
+    corretta: 2
+    spiegazione: Art. 50, c. 1, lett. b), d.lgs. 36/2023.
+  - domanda: "Per i lavori tra 150.000 euro e 1 milione, la procedura negoziata senza bando richiede la consultazione di almeno:"
+    opzioni:
+      - 3 operatori
+      - 5 operatori
+      - 10 operatori
+      - 20 operatori
+    corretta: 2
+    spiegazione: "Art. 50, c. 1, lett. c). Da 1 milione alla soglia UE: almeno 10 operatori (lett. d)."
+  - domanda: "Nel codice del 2023, RUP significa:"
+    opzioni:
+      - Responsabile unico del procedimento
+      - Responsabile unico del progetto
+      - Referente unico per il pagamento
+      - Registro unico dei partecipanti
+    corretta: 2
+    spiegazione: Art. 15 d.lgs. 36/2023.
+  - domanda: "Il principio di rotazione degli affidamenti si applica in particolare:"
+    opzioni:
+      - Ai contratti sopra soglia europea
+      - Ai contratti sotto soglia
+      - Solo alle concessioni
+      - Solo ai contratti di lavoro dipendente
+    corretta: 2
+    spiegazione: Art. 49 d.lgs. 36/2023.
+  - domanda: "I contratti di servizi ad alta intensità di manodopera sono aggiudicati:"
+    opzioni:
+      - Con il criterio del minor prezzo
+      - Esclusivamente con l'offerta economicamente più vantaggiosa (miglior rapporto qualità/prezzo)
+      - Per sorteggio
+      - Con asta al rialzo
+    corretta: 2
+    spiegazione: Art. 108, c. 2, d.lgs. 36/2023.
+  - domanda: Salvo eccezioni, il contratto non può essere stipulato prima di quanti giorni dalla comunicazione dell'aggiudicazione (stand still)?
+    opzioni:
+      - "10"
+      - "20"
+      - "35"
+      - "60"
+    corretta: 3
+    spiegazione: Art. 18, c. 3, d.lgs. 36/2023.
+  - domanda: Chi gestisce la Banca dati nazionale dei contratti pubblici?
+    opzioni:
+      - Il Ministero dell'economia
+      - L'ANAC
+      - Consip
+      - La Corte dei conti
+    corretta: 2
+    spiegazione: Art. 23 d.lgs. 36/2023.
+  - domanda: "Il fascicolo virtuale dell'operatore economico serve a:"
+    opzioni:
+      - Verificare l'assenza delle cause di esclusione e il possesso dei requisiti
+      - Pagare le fatture
+      - Registrare le presenze in cantiere
+      - Pubblicare i bandi
+    corretta: 1
+    spiegazione: Art. 24 d.lgs. 36/2023.
+  - domanda: "Le cause di esclusione AUTOMATICA dalla gara sono disciplinate da:"
+    opzioni:
+      - Art. 94 d.lgs. 36/2023
+      - Art. 95 d.lgs. 36/2023
+      - Art. 101 d.lgs. 36/2023
+      - Art. 119 d.lgs. 36/2023
+    corretta: 1
+    spiegazione: L'art. 95 disciplina le cause di esclusione non automatica, l'art. 101 il soccorso istruttorio, l'art. 119 il subappalto.
+  - domanda: "La garanzia provvisoria è pari, di regola, al:"
+    opzioni:
+      - 0,5% del valore
+      - 2% del valore complessivo della procedura
+      - 10% del valore
+      - 20% del valore
+    corretta: 2
+    spiegazione: Art. 106 d.lgs. 36/2023 (può essere ridotta fino all'1% o aumentata fino al 4%).
+  - domanda: "Il programma triennale dei lavori pubblici comprende i lavori di importo stimato pari o superiore a:"
+    opzioni:
+      - 40.000 euro
+      - 100.000 euro
+      - 150.000 euro
+      - 1.000.000 euro
+    corretta: 3
+    spiegazione: Art. 37 d.lgs. 36/2023; per acquisti di beni e servizi la soglia è 140.000 euro.
+  - domanda: "Il d.lgs. 36/2023 ha acquistato efficacia dal:"
+    opzioni:
+      - 1° aprile 2023
+      - 1° luglio 2023
+      - 1° gennaio 2024
+      - 31 marzo 2023
+    corretta: 2
+    spiegazione: "Art. 229: entrato in vigore il 1° aprile 2023, efficace dal 1° luglio 2023. Correttivo: d.lgs. 209/2024."
+  - domanda: "Il contratto è stipulato, a pena di nullità:"
+    opzioni:
+      - Anche oralmente
+      - In forma scritta, con atto pubblico notarile informatico, forma pubblica amministrativa, scrittura privata o modalità elettronica
+      - Solo con stretta di mano davanti a testimoni
+      - Solo per corrispondenza cartacea
+    corretta: 2
+    spiegazione: Art. 18, c. 1, d.lgs. 36/2023.

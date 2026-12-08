@@ -1,0 +1,149 @@
+# Formato: per ogni domanda, "corretta" è il numero dell'opzione giusta (da 1).
+titolo: Anticorruzione, codice di comportamento, reati PA
+settimana: 4
+ordine: 4
+domande:
+  - domanda: Chi adotta il Piano nazionale anticorruzione (PNA)?
+    opzioni:
+      - Il Ministro dell'interno
+      - L'ANAC
+      - La Corte dei conti
+      - Il Dipartimento della funzione pubblica, in via esclusiva
+    corretta: 2
+    spiegazione: Art. 1, c. 2-bis, L. 190/2012.
+  - domanda: "Negli enti locali il Responsabile della prevenzione della corruzione e della trasparenza (RPCT) è individuato, di norma:"
+    opzioni:
+      - Nel sindaco
+      - Nel segretario o nel dirigente apicale
+      - In un consigliere di minoranza
+      - In un consulente esterno
+    corretta: 2
+    spiegazione: Art. 1, c. 7, L. 190/2012.
+  - domanda: Dove confluisce oggi la pianificazione anticorruzione e trasparenza degli enti?
+    opzioni:
+      - Nel DUP
+      - Nel PIAO (Piano integrato di attività e organizzazione)
+      - Nel PEG
+      - Nel rendiconto
+    corretta: 2
+    spiegazione: Art. 6 DL 80/2021 e DPR 81/2022.
+  - domanda: "La tutela di chi segnala illeciti (whistleblowing) è oggi disciplinata principalmente da:"
+    opzioni:
+      - L. 241/1990
+      - D.lgs. 24/2023
+      - DPR 62/2013
+      - D.lgs. 33/2013
+    corretta: 2
+    spiegazione: D.lgs. 24/2023, attuazione della direttiva UE 2019/1937.
+  - domanda: "Il 'pantouflage' (art. 53, c. 16-ter, d.lgs. 165/2001) vieta ai dipendenti che hanno esercitato poteri autoritativi o negoziali di lavorare per i privati destinatari di quei poteri per:"
+    opzioni:
+      - 1 anno dalla cessazione
+      - 3 anni dalla cessazione
+      - 5 anni dalla cessazione
+      - Tutta la vita
+    corretta: 2
+    spiegazione: Il divieto riguarda chi ha esercitato quei poteri negli ultimi 3 anni di servizio.
+  - domanda: "Secondo il codice di comportamento (DPR 62/2013), i regali di modico valore sono quelli di valore non superiore, in via orientativa, a:"
+    opzioni:
+      - 50 euro
+      - 100 euro
+      - 150 euro
+      - 300 euro
+    corretta: 3
+    spiegazione: Art. 4, c. 5, DPR 62/2013; i codici dei singoli enti possono fissare limiti inferiori.
+  - domanda: "Il dipendente comunica al responsabile dell'ufficio la propria adesione ad associazioni i cui ambiti possano interferire con l'ufficio entro:"
+    opzioni:
+      - 5 giorni
+      - 10 giorni
+      - 30 giorni
+      - Non deve comunicarlo
+    corretta: 2
+    spiegazione: Art. 5 DPR 62/2013; non si applica a partiti politici e sindacati.
+  - domanda: "L'obbligo di astensione del dipendente (art. 7 DPR 62/2013) riguarda decisioni che coinvolgono interessi propri o di parenti e affini entro il:"
+    opzioni:
+      - Primo grado
+      - Secondo grado
+      - Quarto grado
+      - Sesto grado
+    corretta: 2
+    spiegazione: Art. 7 DPR 62/2013 (anche coniuge e conviventi).
+  - domanda: "La violazione dei doveri del codice di comportamento è:"
+    opzioni:
+      - Irrilevante se non è reato
+      - Fonte di responsabilità disciplinare
+      - Sanzionata solo dall'ANAC
+      - Causa automatica di licenziamento
+    corretta: 2
+    spiegazione: Art. 54, c. 3, d.lgs. 165/2001 e art. 16 DPR 62/2013.
+  - domanda: "Le modifiche al codice di comportamento introdotte dal DPR 81/2023 riguardano, tra l'altro:"
+    opzioni:
+      - L'uso delle tecnologie informatiche e dei social media
+      - Il trattamento economico
+      - Le ferie
+      - L'orario di lavoro
+    corretta: 1
+    spiegazione: Nuovi artt. 11-bis e 11-ter DPR 62/2013.
+  - domanda: "Il codice di comportamento di ciascuna amministrazione è adottato previo parere obbligatorio:"
+    opzioni:
+      - Del Garante privacy
+      - Dell'Organismo indipendente di valutazione (OIV)
+      - Del prefetto
+      - Del consiglio comunale
+    corretta: 2
+    spiegazione: Art. 54, c. 5, d.lgs. 165/2001.
+  - domanda: "Secondo l'art. 357 c.p., è pubblico ufficiale chi esercita una pubblica funzione:"
+    opzioni:
+      - Legislativa, giudiziaria o amministrativa
+      - Solo giudiziaria
+      - Solo se dipendente pubblico di ruolo
+      - Solo se eletto
+    corretta: 1
+    spiegazione: Rileva la funzione esercitata, non il rapporto di impiego.
+  - domanda: "Il peculato (art. 314 c.p.) consiste nell'appropriarsi di denaro o cose mobili altrui:"
+    opzioni:
+      - Di cui si ha il possesso o la disponibilità per ragione dell'ufficio o servizio
+      - Sottratte a un privato con violenza
+      - Ricevute in regalo
+      - Trovate per caso
+    corretta: 1
+    spiegazione: Art. 314 c.p.; il peculato d'uso (c. 2) riguarda l'uso momentaneo con immediata restituzione.
+  - domanda: Quale reato è stato ABROGATO dalla L. 114/2024?
+    opzioni:
+      - Peculato
+      - Abuso d'ufficio (art. 323 c.p.)
+      - Concussione
+      - Corruzione propria
+    corretta: 2
+    spiegazione: L. 114/2024 (riforma Nordio), che ha anche riscritto il traffico di influenze illecite (art. 346-bis).
+  - domanda: "L'indebita destinazione di denaro o cose mobili (art. 314-bis c.p.) è stata introdotta nel:"
+    opzioni:
+      - "1990"
+      - "2012"
+      - "2019"
+      - "2024"
+    corretta: 4
+    spiegazione: DL 92/2024, convertito dalla L. 112/2024.
+  - domanda: Cosa distingue la concussione (art. 317 c.p.) dall'induzione indebita (art. 319-quater c.p.)?
+    opzioni:
+      - Nella concussione c'è costrizione e il privato è vittima; nell'induzione è punito anche il privato che dà o promette
+      - Non c'è alcuna differenza
+      - Nell'induzione il privato non è mai punibile
+      - La concussione riguarda solo i privati
+    corretta: 1
+    spiegazione: L'induzione indebita è stata introdotta dalla L. 190/2012.
+  - domanda: "Il pubblico ufficiale che riceve denaro per l'esercizio delle sue funzioni o dei suoi poteri commette:"
+    opzioni:
+      - Corruzione per l'esercizio della funzione (art. 318 c.p.)
+      - Peculato
+      - Rifiuto di atti d'ufficio
+      - Truffa
+    corretta: 1
+    spiegazione: Art. 318 c.p.; la corruzione per atto contrario ai doveri d'ufficio è all'art. 319.
+  - domanda: "Il rifiuto di atti d'ufficio (art. 328, c. 1, c.p.) riguarda atti da compiere senza ritardo per ragioni di:"
+    opzioni:
+      - Giustizia, sicurezza pubblica, ordine pubblico, igiene e sanità
+      - Convenienza economica
+      - Opportunità politica
+      - Rappresentanza
+    corretta: 1
+    spiegazione: Art. 328 c.p.
