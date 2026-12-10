@@ -23,6 +23,22 @@ export interface Concorso {
   massimo: number;
   ordine: number;
   sezioni: Sezione[];
+  schede: Scheda[];
+}
+
+/** Scheda di teoria: riassunto di un argomento, collegato alle sezioni di quiz. */
+export interface Scheda {
+  id: string;
+  titolo: string;
+  ordine: number;
+  /** Data di verifica dei contenuti (AAAA-MM-GG). */
+  aggiornata: string;
+  /** Id delle sezioni di quiz sullo stesso argomento. */
+  quiz: string[];
+  /** Norme e fonti su cui si basa la scheda. */
+  fonti: string[];
+  /** Testo già convertito in HTML in fase di build. */
+  html: string;
 }
 
 /** Domanda con riferimenti alla sezione, usata durante il quiz. */

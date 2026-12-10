@@ -2,18 +2,29 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
 import type { Concorso, Domanda, Sezione } from './types';
+import { esportaSchede, loadSchede, perIlSito } from './schede';
+
+export interface Caricamento {
+  data: Concorso[];
+  /** File letti, da tenere sotto osservazione in sviluppo. */
+  files: string[];
+  /** Per ogni concorso con schede, tutte le schede in un unico Markdown. */
+  esportazioni: { id: string; markdown: string }[];
+}
 
 /**
  * Carica e valida tutti i concorsi da `dir`.
  * Struttura attesa:
  *   concorsi/<id>/concorso.yaml
  *   concorsi/<id>/domande/*.yaml
+ *   concorsi/<id>/schede/*.md     (facoltativo)
  * Lancia un errore con l'elenco completo dei problemi trovati.
  */
-export function loadConcorsi(dir: string): { data: Concorso[]; files: string[] } {
+export function loadConcorsi(dir: string): Caricamento {
   const errors: string[] = [];
   const files: string[] = [];
   const concorsi: Concorso[] = [];
+  const esportazioni: Caricamento['esportazioni'] = [];
 
   for (const id of fs.readdirSync(dir).sort()) {
     const base = path.join(dir, id);
@@ -36,6 +47,7 @@ export function loadConcorsi(dir: string): { data: Concorso[]; files: string[] }
       massimo: num(meta.massimo ?? 30, `${where}: massimo`, errors),
       ordine: num(meta.ordine ?? 100, `${where}: ordine`, errors),
       sezioni: [],
+      schede: [],
     };
 
     const domandeDir = path.join(base, 'domande');
@@ -52,14 +64,24 @@ export function loadConcorsi(dir: string): { data: Concorso[]; files: string[] }
       if (sezione) concorso.sezioni.push(sezione);
     }
     concorso.sezioni.sort((a, b) => a.ordine - b.ordine || a.id.localeCompare(b.id));
+
+    const schede = loadSchede(
+      path.join(base, 'schede'),
+      new Set(concorso.sezioni.map((s) => s.id)),
+      errors,
+      (file) => rel(dir, file),
+    );
+    files.push(...schede.files);
+    concorso.schede = schede.schede.map(perIlSito);
+    if (schede.schede.length) esportazioni.push({ id, markdown: esportaSchede(concorso, schede.schede) });
     concorsi.push(concorso);
   }
 
   if (errors.length) {
-    throw new Error(`Domande non valide (${errors.length} errori):\n- ${errors.join('\n- ')}`);
+    throw new Error(`Contenuti non validi (${errors.length} errori):\n- ${errors.join('\n- ')}`);
   }
   concorsi.sort((a, b) => a.ordine - b.ordine || a.id.localeCompare(b.id));
-  return { data: concorsi, files };
+  return { data: concorsi, files, esportazioni };
 }
 
 function parseSezione(

@@ -1,4 +1,4 @@
-import type { Concorso, DomandaQuiz, Sezione } from './types';
+import type { Concorso, DomandaQuiz, Scheda, Sezione } from './types';
 
 export function shuffle<T>(items: readonly T[], random: () => number = Math.random): T[] {
   const a = items.slice();
@@ -57,4 +57,26 @@ export function valuta(
 
 export function etichettaSezione(s: Sezione): string {
   return s.settimana ? `Settimana ${s.settimana}` : s.titolo;
+}
+
+/** Schede di teoria collegate a una sezione di quiz. */
+export function schedeDellaSezione(concorso: Pick<Concorso, 'schede'>, sezioneId: string): Scheda[] {
+  return concorso.schede.filter((s) => s.quiz.includes(sezioneId));
+}
+
+/** Indirizzo (hash) di una pagina del sito. */
+export function link(concorsoId: string, schedaId?: string): string {
+  const base = `#/${encodeURIComponent(concorsoId)}`;
+  return schedaId ? `${base}/schede/${encodeURIComponent(schedaId)}` : base;
+}
+
+/** Interpreta l'hash dell'indirizzo: `#/<concorso>` oppure `#/<concorso>/schede/<scheda>`. */
+export function leggiLink(hash: string): { concorsoId: string; schedaId?: string } {
+  const [concorsoId = '', tipo, schedaId] = hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  return tipo === 'schede' && schedaId ? { concorsoId, schedaId } : { concorsoId };
+}
+
+/** 2026-12-10 → 10/12/2026 */
+export function dataItaliana(iso: string): string {
+  return iso.split('-').reverse().join('/');
 }
