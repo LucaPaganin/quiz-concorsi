@@ -1,7 +1,17 @@
 import './style.css';
 import concorsi from 'virtual:concorsi';
-import type { Concorso, DomandaQuiz } from './types';
-import { domandeDi, etichettaSezione, mescolaOpzioni, shuffle, valuta } from './quiz';
+import type { Concorso, DomandaQuiz, Scheda } from './types';
+import {
+  dataItaliana,
+  domandeDi,
+  etichettaSezione,
+  leggiLink,
+  link,
+  mescolaOpzioni,
+  schedeDellaSezione,
+  shuffle,
+  valuta,
+} from './quiz';
 import { Archivio } from './storage';
 
 type Modo = 'allenamento' | 'errori' | 'simulazione';
@@ -31,12 +41,15 @@ const esc = (s: string) =>
 function route(): void {
   stopTimer();
   sess = undefined;
-  const id = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-  concorso = concorsi.find((c) => c.id === id);
+  const { concorsoId, schedaId } = leggiLink(location.hash);
+  concorso = concorsi.find((c) => c.id === concorsoId);
   if (concorso) {
     archivio = new Archivio(concorso.id);
-    document.title = `Quiz – ${concorso.titolo}`;
-    renderConcorso();
+    const scheda = concorso.schede.find((s) => s.id === schedaId);
+    document.title = `${scheda ? scheda.titolo : 'Quiz'} – ${concorso.titolo}`;
+    if (scheda) renderScheda(scheda);
+    else renderConcorso();
+    window.scrollTo(0, 0);
   } else {
     document.title = 'Quiz concorsi';
     renderElenco();
@@ -51,7 +64,7 @@ function renderElenco(): void {
       ${concorsi
         .map((c) => {
           const n = domandeDi(c.sezioni).length;
-          return `<a class="item" href="#/${encodeURIComponent(c.id)}">
+          return `<a class="item" href="${link(c.id)}">
             <span><b>${esc(c.titolo)}</b><small>${esc(c.descrizione)}${c.descrizione ? ' · ' : ''}${n} domande</small></span>
             <span class="badge">Apri →</span></a>`;
         })
@@ -70,6 +83,7 @@ function renderConcorso(): void {
     <p class="back"><a href="#/">← Tutti i concorsi</a></p>
     <h1>${esc(c.titolo)}</h1>
     <p class="sub">${totale} domande. I progressi restano salvati su questo dispositivo.</p>
+    ${renderElencoSchede(c)}
 
     <h2>Allenamento per materia</h2>
     <p class="muted">Correzione e spiegazione subito dopo ogni risposta.</p>
@@ -131,6 +145,46 @@ function renderConcorso(): void {
     ${c.nota ? `<p class="muted foot">${esc(c.nota)}</p>` : ''}`;
 }
 
+// ---------- schede di teoria ----------
+
+function renderElencoSchede(c: Concorso): string {
+  if (!c.schede.length) return '';
+  return `
+    <h2>Teoria</h2>
+    <p class="muted">Una scheda per materia, con gli articoli da ricordare. Ogni scheda porta al quiz sullo stesso argomento.</p>
+    <div class="list">
+      ${c.schede
+        .map(
+          (s) => `<a class="item" href="${link(c.id, s.id)}">
+            <span><b>${esc(s.titolo)}</b><small>${esc(s.fonti.join(' · '))}</small></span>
+            <span class="badge">Leggi →</span></a>`,
+        )
+        .join('')}
+    </div>
+    <p class="muted"><a href="/schede/${encodeURIComponent(c.id)}.md" download>Scarica tutte le schede in un file</a> (per stamparle o caricarle in ChatGPT).</p>`;
+}
+
+function renderScheda(s: Scheda): void {
+  const c = concorso!;
+  const sezioni = c.sezioni.filter((x) => s.quiz.includes(x.id));
+  const quiz = sezioni.length
+    ? `<h2>Mettiti alla prova</h2><div class="list">${sezioni
+        .map(
+          (x) => `<button class="item" data-action="allenamento" data-sezione="${esc(x.id)}">
+            <span><b>${esc(etichettaSezione(x))}</b><small>${esc(x.titolo)} · ${x.domande.length} domande</small></span>
+            <span class="badge">Quiz →</span></button>`,
+        )
+        .join('')}</div>`
+    : '';
+  // L'HTML della scheda è generato in build dai file Markdown del repository: non contiene input esterni.
+  app.innerHTML = `
+    <p class="back"><a href="${link(c.id)}">← ${esc(c.titolo)}</a></p>
+    <h1>${esc(s.titolo)}</h1>
+    <p class="sub">Fonti: ${esc(s.fonti.join('; '))}. Verificata il ${esc(dataItaliana(s.aggiornata))}.</p>
+    <article class="card scheda">${s.html}</article>
+    ${quiz}`;
+}
+
 // ---------- avvio sessioni ----------
 
 function avviaAllenamento(sezioneId: string): void {
@@ -189,8 +243,14 @@ function renderDomanda(): void {
     })
     .join('');
 
+  const ripasso =
+    risposto && risposta !== d.corretta
+      ? schedeDellaSezione(concorso!, d.sezione.id)
+          .map((sc) => `<a href="${link(concorso!.id, sc.id)}">Ripassa la scheda «${esc(sc.titolo)}»</a>`)
+          .join('')
+      : '';
   const feedback = risposto
-    ? `<div class="expl"><b>${risposta === d.corretta ? 'Giusta.' : 'Sbagliata.'}</b> ${esc(d.spiegazione)}</div>`
+    ? `<div class="expl"><b>${risposta === d.corretta ? 'Giusta.' : 'Sbagliata.'}</b> ${esc(d.spiegazione)}${ripasso}</div>`
     : s.conferma
       ? `<div class="expl">Hai ${s.risposte.filter((r) => r === null).length} domande senza risposta. Premi di nuovo "Consegna" per confermare.</div>`
       : '';
@@ -330,9 +390,8 @@ app.addEventListener('click', (ev) => {
     case 'consegna':
       return consegna();
     case 'esci':
-      stopTimer();
-      sess = undefined;
-      return renderConcorso();
+      // torna alla pagina di partenza (concorso o scheda)
+      return route();
   }
 });
 
