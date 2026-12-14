@@ -161,7 +161,7 @@ function renderElencoSchede(c: Concorso): string {
         )
         .join('')}
     </div>
-    <p class="muted"><a href="/schede/${encodeURIComponent(c.id)}.md" download>Scarica tutte le schede in un file</a> (per stamparle o caricarle in ChatGPT).</p>`;
+    <p class="muted"><a href="/schede/${encodeURIComponent(c.id)}.md" download>Scarica tutte le schede in un file</a> (per stamparle o caricarle in Gemini Notebook).</p>`;
 }
 
 function renderScheda(s: Scheda): void {
