@@ -107,7 +107,7 @@ export function perIlSito({ markdown: _markdown, ...scheda }: SchedaSorgente): S
 
 /**
  * Tutte le schede di un concorso in un unico file Markdown, pensato per essere caricato
- * in un assistente AI (es. un progetto ChatGPT) come fonte di riferimento.
+ * in un assistente AI (es. Gemini Notebook) come fonte di riferimento.
  */
 export function esportaSchede(concorso: Pick<Concorso, 'titolo'>, schede: readonly SchedaSorgente[]): string {
   const parti = [
