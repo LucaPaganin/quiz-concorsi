@@ -71,3 +71,10 @@ La build controlla intestazione, data, fonti e che le sezioni in `quiz` esistano
 ## Nuovo concorso
 
 Crea `concorsi/<id>/concorso.yaml` e almeno un file in `concorsi/<id>/domande/`. Compare da solo nella pagina iniziale, all'indirizzo `#/<id>`.
+
+## Piano di studio e progressi
+
+- `concorso.yaml` può avere un `piano`: una voce per settimana con `dal`, `al` (AAAA-MM-GG), `titolo`, `sezioni` (file in `domande/` senza `.yaml`) e `nota`. Il loader controlla date e sezioni.
+- Un argomento è completato quando tutte le sue domande hanno una risposta e almeno l'80% delle ultime risposte è giusto; una settimana quando lo sono tutti i suoi argomenti. Le settimane senza argomenti si segnano a mano.
+- I progressi stanno nel browser (localStorage) e, se il link contiene `?u=<codice>` (8-40 caratteri `a-z0-9-`), anche online: funzione Netlify `netlify/functions/progressi.mts` su Netlify Blobs, chiave `<concorso>/<codice>`. Vince la copia modificata per ultima. Il codice resta ricordato nel browser.
+- Link personale: `https://quiz-concorsi.netlify.app/?u=<codice>#/<concorso>`.

@@ -16,5 +16,9 @@
     "vite": "^6.0.0",
     "vitest": "^3.0.0",
     "yaml": "^2.6.0"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13",
+    "@netlify/functions": "^7.0.0"
   }
 }
