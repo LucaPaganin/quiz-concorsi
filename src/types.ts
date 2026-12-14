@@ -24,6 +24,19 @@ export interface Concorso {
   ordine: number;
   sezioni: Sezione[];
   schede: Scheda[];
+  /** Piano di studio settimanale (facoltativo). */
+  piano: Settimana[];
+}
+
+/** Una settimana del piano di studio. */
+export interface Settimana {
+  /** Primo e ultimo giorno, AAAA-MM-GG. */
+  dal: string;
+  al: string;
+  titolo: string;
+  /** Id delle sezioni di quiz da completare in questa settimana. */
+  sezioni: string[];
+  nota: string;
 }
 
 /** Scheda di teoria: riassunto di un argomento, collegato alle sezioni di quiz. */

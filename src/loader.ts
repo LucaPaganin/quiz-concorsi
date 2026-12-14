@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
-import type { Concorso, Domanda, Sezione } from './types';
+import type { Concorso, Domanda, Sezione, Settimana } from './types';
 import { esportaSchede, loadSchede, perIlSito } from './schede';
 
 export interface Caricamento {
@@ -48,6 +48,7 @@ export function loadConcorsi(dir: string): Caricamento {
       ordine: num(meta.ordine ?? 100, `${where}: ordine`, errors),
       sezioni: [],
       schede: [],
+      piano: [],
     };
 
     const domandeDir = path.join(base, 'domande');
@@ -64,6 +65,7 @@ export function loadConcorsi(dir: string): Caricamento {
       if (sezione) concorso.sezioni.push(sezione);
     }
     concorso.sezioni.sort((a, b) => a.ordine - b.ordine || a.id.localeCompare(b.id));
+    concorso.piano = parsePiano(meta.piano, where, new Set(concorso.sezioni.map((s) => s.id)), errors);
 
     const schede = loadSchede(
       path.join(base, 'schede'),
@@ -82,6 +84,39 @@ export function loadConcorsi(dir: string): Caricamento {
   }
   concorsi.sort((a, b) => a.ordine - b.ordine || a.id.localeCompare(b.id));
   return { data: concorsi, files, esportazioni };
+}
+
+const DATA = /^\d{4}-\d{2}-\d{2}$/;
+
+function parsePiano(raw: unknown, where: string, sezioni: Set<string>, errors: string[]): Settimana[] {
+  if (raw === undefined) return [];
+  if (!Array.isArray(raw)) {
+    errors.push(`${where}: 'piano' deve essere una lista`);
+    return [];
+  }
+  return raw.map((w: unknown, i: number) => {
+    const at = `${where}, piano, settimana ${i + 1}`;
+    const r = (w && typeof w === 'object' ? w : {}) as Record<string, unknown>;
+    // il parser YAML può restituire le date come stringhe o come Date
+    const data = (v: unknown, campo: string) => {
+      const t = v instanceof Date ? v.toISOString().slice(0, 10) : String(v ?? '');
+      if (!DATA.test(t)) errors.push(`${at}: '${campo}' deve essere una data AAAA-MM-GG`);
+      return t;
+    };
+    const dal = data(r.dal, 'dal');
+    const al = data(r.al, 'al');
+    if (dal > al) errors.push(`${at}: 'dal' è dopo 'al'`);
+    const ids = Array.isArray(r.sezioni) ? r.sezioni.map(String) : [];
+    if (r.sezioni !== undefined && !Array.isArray(r.sezioni)) errors.push(`${at}: 'sezioni' deve essere una lista`);
+    for (const id of ids) if (!sezioni.has(id)) errors.push(`${at}: sezione '${id}' inesistente`);
+    return {
+      dal,
+      al,
+      titolo: str(r.titolo, `${at}: titolo`, errors),
+      sezioni: ids,
+      nota: optStr(r.nota, `${at}: nota`, errors) ?? '',
+    };
+  });
 }
 
 function parseSezione(

@@ -1,6 +1,6 @@
 import './style.css';
 import concorsi from 'virtual:concorsi';
-import type { Concorso, DomandaQuiz, Scheda } from './types';
+import type { Concorso, DomandaQuiz, Scheda, Settimana } from './types';
 import {
   dataItaliana,
   domandeDi,
@@ -12,7 +12,8 @@ import {
   shuffle,
   valuta,
 } from './quiz';
-import { Archivio } from './storage';
+import { Archivio, codiceUtente } from './storage';
+import { OBIETTIVO, statoSettimana, statoSezione } from './progressi';
 
 type Modo = 'allenamento' | 'errori' | 'simulazione';
 
@@ -32,6 +33,8 @@ let concorso: Concorso | undefined;
 let archivio: Archivio | undefined;
 let sess: Sessione | undefined;
 let timer: number | undefined;
+let pagina: 'concorso' | 'altro' = 'altro';
+const utente = codiceUtente();
 
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -43,8 +46,15 @@ function route(): void {
   sess = undefined;
   const { concorsoId, schedaId } = leggiLink(location.hash);
   concorso = concorsi.find((c) => c.id === concorsoId);
+  pagina = 'altro';
   if (concorso) {
-    archivio = new Archivio(concorso.id);
+    if (archivio?.concorsoId !== concorso.id) {
+      archivio?.svuota();
+      // se arrivano dal server progressi più recenti, aggiorna la pagina del concorso
+      archivio = new Archivio(concorso.id, utente, () => {
+        if (pagina === 'concorso' && !sess) renderConcorso();
+      });
+    }
     const scheda = concorso.schede.find((s) => s.id === schedaId);
     document.title = `${scheda ? scheda.titolo : 'Quiz'} – ${concorso.titolo}`;
     if (scheda) renderScheda(scheda);
@@ -79,10 +89,12 @@ function renderConcorso(): void {
   const p = archivio!.data;
   const nErr = Object.keys(p.errori).filter((k) => domandeDi(c.sezioni).some((d) => d.key === k)).length;
   const totale = domandeDi(c.sezioni).length;
+  pagina = 'concorso';
   app.innerHTML = `
     <p class="back"><a href="#/">← Tutti i concorsi</a></p>
     <h1>${esc(c.titolo)}</h1>
-    <p class="sub">${totale} domande. I progressi restano salvati su questo dispositivo.</p>
+    <p class="sub">${totale} domande. ${statoSalvataggio()}</p>
+    ${renderPiano(c)}
     ${renderElencoSchede(c)}
 
     <h2>Allenamento per materia</h2>
@@ -90,12 +102,15 @@ function renderConcorso(): void {
     <div class="list">
       ${c.sezioni
         .map((s) => {
-          const st = p.sezioni[s.id];
+          const st = statoSezione(s, p);
           const label = s.settimana ? `Settimana ${s.settimana}` : s.titolo;
           const sub = s.settimana ? `${s.titolo} · ${s.domande.length} domande` : `${s.domande.length} domande`;
-          return `<button class="item" data-action="allenamento" data-sezione="${esc(s.id)}">
-            <span><b>${esc(label)}</b><small>${esc(sub)}</small></span>
-            <span class="badge">${st ? `ultimo: ${st.giuste}/${st.totale}` : 'da fare'}</span></button>`;
+          const badge = !st.fatte
+            ? 'da fare'
+            : `${st.completata ? '✓ ' : ''}fatte ${st.fatte}/${st.totale} · giuste ${percento(st.giuste / st.totale)}`;
+          return `<button class="item${st.completata ? ' done' : ''}" data-action="allenamento" data-sezione="${esc(s.id)}">
+            <span><b>${esc(label)}</b><small>${esc(sub)}</small>${barra(st.giuste / st.totale)}</span>
+            <span class="badge">${badge}</span></button>`;
         })
         .join('')}
     </div>
@@ -145,6 +160,62 @@ function renderConcorso(): void {
     ${c.nota ? `<p class="muted foot">${esc(c.nota)}</p>` : ''}`;
 }
 
+function statoSalvataggio(): string {
+  switch (archivio!.stato) {
+    case 'online':
+      return 'I progressi sono salvati online: aprendo il tuo link li ritrovi su qualsiasi dispositivo.';
+    case 'in-corso':
+      return 'Sto recuperando i progressi salvati online…';
+    case 'errore':
+      return 'Non riesco a raggiungere il salvataggio online: per ora i progressi restano su questo dispositivo.';
+    default:
+      return 'I progressi restano salvati su questo dispositivo.';
+  }
+}
+
+const percento = (x: number) => `${Math.round(x * 100)}%`;
+const barra = (x: number) => `<span class="bar"><i style="width:${Math.round(Math.min(1, x) * 100)}%"></i></span>`;
+const giorno = (iso: string) => dataItaliana(iso).slice(0, 5);
+
+function renderPiano(c: Concorso): string {
+  if (!c.piano.length) return '';
+  const p = archivio!.data;
+  const fatte = c.piano.filter((w) => statoSettimana(w, c, p).completata).length;
+  return `
+    <h2>Il tuo piano</h2>
+    <p class="muted">${fatte} settimane su ${c.piano.length} completate. Un argomento è fatto quando hai risposto a tutte le domande
+      e almeno l'${percento(OBIETTIVO)} è giusto (conta l'ultima risposta a ogni domanda).</p>
+    <div class="list">${c.piano.map((w) => renderSettimana(c, w)).join('')}</div>`;
+}
+
+function renderSettimana(c: Concorso, w: Settimana): string {
+  const st = statoSettimana(w, c, archivio!.data);
+  const stato = st.completata ? '✓ Fatta' : st.fase === 'corrente' ? 'Questa settimana' : st.fase === 'passata' ? 'In ritardo' : 'Da fare';
+  const sezioni = c.sezioni.filter((s) => w.sezioni.includes(s.id));
+  const quiz = sezioni
+    .map((s) => {
+      const ss = statoSezione(s, archivio!.data);
+      return `<button class="sec small" data-action="allenamento" data-sezione="${esc(s.id)}">${ss.completata ? '✓ ' : ''}${esc(s.titolo)} · ${percento(ss.giuste / ss.totale)}</button>`;
+    })
+    .join('');
+  const manuale = sezioni.length
+    ? ''
+    : `<button class="sec small" data-action="settimana" data-dal="${esc(w.dal)}">${st.manuale ? 'Segna come da fare' : 'Segna come fatta'}</button>`;
+  return `<div class="week ${st.fase}${st.completata ? ' done' : ''}">
+    <div class="row between"><b>${giorno(w.dal)}–${giorno(w.al)} · ${esc(w.titolo)}</b><span class="badge">${stato}</span></div>
+    ${w.nota ? `<small>${esc(w.nota)}</small>` : ''}
+    ${sezioni.length ? barra(st.avanzamento) : ''}
+    <div class="row">${quiz}${manuale}</div></div>`;
+}
+
+function segnaSettimana(dal: string): void {
+  const s = archivio!.data.settimane;
+  if (s[dal]) delete s[dal];
+  else s[dal] = true;
+  archivio!.salva();
+  renderConcorso();
+}
+
 // ---------- schede di teoria ----------
 
 function renderElencoSchede(c: Concorso): string {
@@ -161,7 +232,7 @@ function renderElencoSchede(c: Concorso): string {
         )
         .join('')}
     </div>
-    <p class="muted"><a href="/schede/${encodeURIComponent(c.id)}.md" download>Scarica tutte le schede in un file</a> (per stamparle o caricarle in Gemini Notebook).</p>`;
+    <p class="muted"><a href="/schede/${encodeURIComponent(c.id)}.md" download>Scarica tutte le schede in un file</a> (per stamparle).</p>`;
 }
 
 function renderScheda(s: Scheda): void {
@@ -281,6 +352,7 @@ function rispondi(k: number): void {
   s.risposte[s.i] = k;
   const d = s.domande[s.i];
   const errori = archivio!.data.errori;
+  archivio!.data.risposte[d.key] = k === d.corretta ? 1 : 0;
   if (k === d.corretta) {
     if (s.modo === 'errori') delete errori[d.key];
   } else {
@@ -335,6 +407,7 @@ function consegna(forzata = false): void {
   let revisione = '';
   s.domande.forEach((d, i) => {
     const r = s.risposte[i];
+    if (r !== null) archivio!.data.risposte[d.key] = r === d.corretta ? 1 : 0;
     if (r === d.corretta) {
       delete errori[d.key];
       return;
@@ -389,6 +462,8 @@ app.addEventListener('click', (ev) => {
       return renderDomanda();
     case 'consegna':
       return consegna();
+    case 'settimana':
+      return segnaSettimana(el.dataset.dal!);
     case 'esci':
       // torna alla pagina di partenza (concorso o scheda)
       return route();
@@ -396,4 +471,8 @@ app.addEventListener('click', (ev) => {
 });
 
 window.addEventListener('hashchange', route);
+window.addEventListener('pagehide', () => archivio?.svuota());
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') archivio?.svuota();
+});
 route();

@@ -58,3 +58,16 @@ button:disabled { opacity: .45; cursor: default; }
 .scheda th, .scheda td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 .scheda th { background: #f0efec; }
 .expl a { display: block; margin-top: 6px; }
+.bar { display: block; height: 6px; background: #ecebe7; border-radius: 3px; margin-top: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--acc); }
+.done .bar i { background: var(--ok); }
+.item.done { border-color: var(--ok); }
+.week { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.week small { color: var(--muted); display: block; margin-top: 2px; }
+.week .row { margin-top: 8px; }
+.week.corrente { border-color: var(--acc); box-shadow: inset 3px 0 0 var(--acc); }
+.week.done { border-color: var(--ok); }
+.week.done .badge { color: var(--ok); }
+.week.passata:not(.done) .badge { color: var(--ko); }
+button.small { padding: 6px 10px; font-size: .88rem; }
+.week > .row.between { flex-wrap: nowrap; align-items: flex-start; margin-top: 0; }

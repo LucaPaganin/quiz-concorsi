@@ -4,3 +4,40 @@ nota: Domande basate sul testo vigente delle norme a dicembre 2026. Se una rispo
 soglia: 21
 massimo: 30
 ordine: 1
+# Piano di studio: una voce per settimana. "sezioni" = file in domande/ (senza .yaml).
+# Una settimana è completata quando ogni sua sezione ha tutte le domande fatte almeno una volta
+# e almeno l'80% di risposte giuste all'ultimo tentativo. Senza sezioni si segna a mano.
+piano:
+  - dal: 2026-12-15
+    al: 2026-12-21
+    titolo: Atti e procedimento
+    sezioni: [02-atti-e-procedimento]
+    nota: Inviare la domanda su inPA e pagare la tassa entro il 30/12, ore 23:59.
+  - dal: 2026-12-22
+    al: 2026-12-28
+    titolo: Accesso e trasparenza
+    sezioni: [03-accesso-trasparenza]
+    nota: Settimana più leggera per Natale.
+  - dal: 2026-12-29
+    al: 2027-01-04
+    titolo: Enti locali, anticorruzione e reati contro la PA
+    sezioni: [01-enti-locali, 04-anticorruzione-reati-pa]
+  - dal: 2027-01-05
+    al: 2027-01-11
+    titolo: Privacy e pubblico impiego
+    sezioni: [05-privacy-pubblico-impiego]
+    nota: Ripasso errori delle materie già fatte.
+  - dal: 2027-01-12
+    al: 2027-01-18
+    titolo: Contratti pubblici
+    sezioni: [07-contratti]
+    nota: Dal 14/01 controllare le comunicazioni del Comune ai candidati.
+  - dal: 2027-01-19
+    al: 2027-01-25
+    titolo: Contabilità
+    sezioni: [06-contabilita]
+  - dal: 2027-01-26
+    al: 2027-01-31
+    titolo: Simulazioni e ripasso errori
+    sezioni: []
+    nota: Una simulazione completa al giorno e ripasso errori fino a zero.
