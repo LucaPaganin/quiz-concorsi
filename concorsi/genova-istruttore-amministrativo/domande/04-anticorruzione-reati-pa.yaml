@@ -51,14 +51,14 @@ domande:
       - 300 euro
     corretta: 3
     spiegazione: Art. 4, c. 5, DPR 62/2013; i codici dei singoli enti possono fissare limiti inferiori.
-  - domanda: "Il dipendente comunica al responsabile dell'ufficio la propria adesione ad associazioni i cui ambiti possano interferire con l'ufficio entro:"
+  - domanda: "Secondo il DPR 62/2013, il dipendente comunica al responsabile dell'ufficio la propria adesione ad associazioni i cui ambiti possano interferire con l'attività dell'ufficio:"
     opzioni:
-      - 5 giorni
-      - 10 giorni
-      - 30 giorni
-      - Non deve comunicarlo
-    corretta: 2
-    spiegazione: Art. 5 DPR 62/2013; non si applica a partiti politici e sindacati.
+      - Tempestivamente
+      - Entro un anno
+      - Solo se l'associazione ha carattere riservato
+      - Non deve comunicarla
+    corretta: 1
+    spiegazione: Art. 5, c. 1, DPR 62/2013. Il codice nazionale non fissa giorni; i codici dei singoli enti possono indicare un termine. Non riguarda partiti politici e sindacati.
   - domanda: "L'obbligo di astensione del dipendente (art. 7 DPR 62/2013) riguarda decisioni che coinvolgono interessi propri o di parenti e affini entro il:"
     opzioni:
       - Primo grado
@@ -147,3 +147,259 @@ domande:
       - Rappresentanza
     corretta: 1
     spiegazione: Art. 328 c.p.
+  - domanda: "Chi individua il Responsabile della prevenzione della corruzione e della trasparenza (RPCT)?"
+    opzioni:
+      - "L'ANAC"
+      - "L'organo di indirizzo dell'ente"
+      - "Il prefetto"
+      - "I dipendenti con elezione"
+    corretta: 2
+    spiegazione: "Art. 1, c. 7, L. 190/2012."
+  - domanda: "Entro quale data si adotta, di regola, il PIAO?"
+    opzioni:
+      - "31 gennaio di ogni anno"
+      - "30 aprile"
+      - "31 luglio"
+      - "31 dicembre"
+    corretta: 1
+    spiegazione: "Art. 6 DL 80/2021."
+  - domanda: "Quale tra questi piani NON è assorbito dal PIAO?"
+    opzioni:
+      - "Il piano della performance"
+      - "Il piano triennale dei fabbisogni di personale"
+      - "Il piano anticorruzione e trasparenza"
+      - "Il bilancio di previsione"
+    corretta: 4
+    spiegazione: "Il PIAO assorbe tra l'altro performance, fabbisogni di personale, lavoro agile e anticorruzione; il bilancio resta un documento contabile separato."
+  - domanda: "La rotazione 'straordinaria' del personale scatta:"
+    opzioni:
+      - "Ogni 5 anni automaticamente"
+      - "In caso di avvio di procedimenti penali o disciplinari per condotte di natura corruttiva"
+      - "Su richiesta del dipendente"
+      - "Solo per i dirigenti"
+    corretta: 2
+    spiegazione: "Art. 16, c. 1, lett. l-quater, d.lgs. 165/2001 e indicazioni ANAC."
+  - domanda: "Chi è condannato, anche con sentenza non definitiva, per reati contro la PA:"
+    opzioni:
+      - "Può far parte di commissioni di concorso"
+      - "Non può far parte di commissioni per l'accesso al pubblico impiego o di gara"
+      - "Può essere assegnato a uffici che gestiscono denaro"
+      - "Non subisce alcuna limitazione"
+    corretta: 2
+    spiegazione: "Art. 35-bis d.lgs. 165/2001."
+  - domanda: "I contratti conclusi in violazione del divieto di pantouflage sono:"
+    opzioni:
+      - "Validi"
+      - "Nulli"
+      - "Annullabili entro 5 anni"
+      - "Sospesi"
+    corretta: 2
+    spiegazione: "Art. 53, c. 16-ter, d.lgs. 165/2001; inoltre i privati non possono contrattare con la PA per 3 anni."
+  - domanda: "L'inconferibilità e l'incompatibilità degli incarichi presso le PA sono disciplinate da:"
+    opzioni:
+      - "D.lgs. 39/2013"
+      - "D.lgs. 33/2013"
+      - "DPR 445/2000"
+      - "L. 241/1990"
+    corretta: 1
+    spiegazione: "D.lgs. 39/2013."
+  - domanda: "Il canale di segnalazione 'esterno' previsto dal d.lgs. 24/2023 (whistleblowing) è gestito da:"
+    opzioni:
+      - "Il sindaco"
+      - "L'ANAC"
+      - "La Corte dei conti"
+      - "Il Garante privacy"
+    corretta: 2
+    spiegazione: "Il canale interno è nell'ente (di norma all'RPCT); poi divulgazione pubblica e denuncia all'autorità giudiziaria."
+  - domanda: "Il whistleblower è tutelato in particolare contro:"
+    opzioni:
+      - "Le ritorsioni, con garanzia di riservatezza della sua identità"
+      - "Ogni procedimento disciplinare anche per fatti estranei"
+      - "Il pagamento delle tasse"
+      - "La valutazione della performance"
+    corretta: 1
+    spiegazione: "D.lgs. 24/2023."
+  - domanda: "I patti di integrità sono strumenti di prevenzione della corruzione usati in particolare:"
+    opzioni:
+      - "Nelle procedure di affidamento dei contratti pubblici"
+      - "Nei concorsi per dirigenti"
+      - "Nei rapporti con il Garante privacy"
+      - "Nelle elezioni comunali"
+    corretta: 1
+    spiegazione: "Art. 1, c. 17, L. 190/2012."
+  - domanda: "Il codice di comportamento nazionale dei dipendenti pubblici è previsto dall'art. 54 del:"
+    opzioni:
+      - "D.lgs. 165/2001"
+      - "TUEL"
+      - "D.lgs. 33/2013"
+      - "Codice penale"
+    corretta: 1
+    spiegazione: "Ed è stato adottato con il DPR 62/2013."
+  - domanda: "Il codice di comportamento adottato da ciascun ente:"
+    opzioni:
+      - "Sostituisce quello nazionale"
+      - "Integra e specifica quello nazionale"
+      - "È facoltativo e non vincolante"
+      - "Vale solo per i dirigenti"
+    corretta: 2
+    spiegazione: "Art. 54, c. 5, d.lgs. 165/2001 e art. 1 DPR 62/2013."
+  - domanda: "I regali ricevuti fuori dai casi consentiti dal codice di comportamento devono essere:"
+    opzioni:
+      - "Tenuti dal dipendente"
+      - "Messi immediatamente a disposizione dell'amministrazione per la restituzione o per essere devoluti a fini istituzionali"
+      - "Venduti"
+      - "Distrutti"
+    corretta: 2
+    spiegazione: "Art. 4, c. 4, DPR 62/2013."
+  - domanda: "Il dipendente pubblico può chiedere regali per sé?"
+    opzioni:
+      - "Sì, se di modico valore"
+      - "No, mai, neanche di modico valore"
+      - "Sì, a Natale"
+      - "Sì, con autorizzazione del sindaco"
+    corretta: 2
+    spiegazione: "Art. 4, c. 2, DPR 62/2013."
+  - domanda: "Sull'astensione del dipendente in caso di conflitto di interessi decide:"
+    opzioni:
+      - "Il dipendente stesso"
+      - "Il responsabile dell'ufficio di appartenenza"
+      - "L'ANAC"
+      - "Il sindaco"
+    corretta: 2
+    spiegazione: "Art. 7 DPR 62/2013."
+  - domanda: "Nei rapporti con il pubblico, il dipendente:"
+    opzioni:
+      - "Può non farsi riconoscere"
+      - "Si fa riconoscere attraverso il badge o altro supporto identificativo e opera con spirito di servizio, correttezza e cortesia"
+      - "Deve rispondere solo per iscritto"
+      - "Può rifiutarsi di rispondere senza motivo"
+    corretta: 2
+    spiegazione: "Art. 12, c. 1, DPR 62/2013."
+  - domanda: "Chi vigila sull'applicazione del codice di comportamento nell'ente?"
+    opzioni:
+      - "I dirigenti, le strutture di controllo interno e l'ufficio per i procedimenti disciplinari"
+      - "Solo il sindaco"
+      - "Solo l'ANAC"
+      - "I sindacati"
+    corretta: 1
+    spiegazione: "Art. 15 DPR 62/2013."
+  - domanda: "Nel concludere accordi e negozi per conto dell'amministrazione, il dipendente:"
+    opzioni:
+      - "Può ricorrere all'opera di intermediari pagati"
+      - "Non ricorre a mediazione di terzi né corrisponde o promette utilità a titolo di intermediazione"
+      - "Deve sempre farsi assistere da un mediatore"
+      - "Può accettare provvigioni"
+    corretta: 2
+    spiegazione: "Art. 14, c. 1, DPR 62/2013."
+  - domanda: "È incaricato di pubblico servizio (art. 358 c.p.) chi:"
+    opzioni:
+      - "Esercita poteri autoritativi e certificativi"
+      - "Presta un pubblico servizio, cioè un'attività disciplinata come la funzione pubblica ma senza i poteri tipici di questa"
+      - "Svolge semplici mansioni d'ordine"
+      - "È un qualsiasi cittadino"
+    corretta: 2
+    spiegazione: "Art. 358 c.p.; sono escluse le semplici mansioni di ordine e la prestazione di opera meramente materiale."
+  - domanda: "Per stabilire se un soggetto è pubblico ufficiale conta:"
+    opzioni:
+      - "Il tipo di contratto di lavoro"
+      - "La funzione concretamente esercitata (concezione oggettiva)"
+      - "L'anzianità di servizio"
+      - "Il titolo di studio"
+    corretta: 2
+    spiegazione: "Artt. 357 e 358 c.p."
+  - domanda: "Il pubblico ufficiale che, giovandosi dell'errore altrui, riceve o trattiene indebitamente denaro commette:"
+    opzioni:
+      - "Peculato mediante profitto dell'errore altrui (art. 316 c.p.)"
+      - "Concussione"
+      - "Truffa aggravata"
+      - "Abuso d'ufficio"
+    corretta: 1
+    spiegazione: "Art. 316 c.p."
+  - domanda: "Chi dà o promette denaro al pubblico ufficiale nella corruzione:"
+    opzioni:
+      - "Non è punibile"
+      - "È punito con le stesse pene previste per il pubblico ufficiale corrotto"
+      - "Riceve solo una sanzione amministrativa"
+      - "È punito solo se recidivo"
+    corretta: 2
+    spiegazione: "Art. 321 c.p."
+  - domanda: "Se l'offerta di denaro al pubblico ufficiale non viene accettata, si configura:"
+    opzioni:
+      - "Corruzione consumata"
+      - "Istigazione alla corruzione (art. 322 c.p.)"
+      - "Nessun reato"
+      - "Concussione"
+    corretta: 2
+    spiegazione: "Art. 322 c.p."
+  - domanda: "Il pubblico ufficiale che riceve denaro per compiere un atto contrario ai doveri d'ufficio commette:"
+    opzioni:
+      - "Corruzione per l'esercizio della funzione (art. 318)"
+      - "Corruzione per un atto contrario ai doveri d'ufficio (art. 319)"
+      - "Peculato d'uso"
+      - "Rifiuto di atti d'ufficio"
+    corretta: 2
+    spiegazione: "Art. 319 c.p."
+  - domanda: "L'omissione di atti d'ufficio (art. 328, c. 2, c.p.) si configura quando il pubblico ufficiale, entro 30 giorni dalla richiesta scritta di chi vi ha interesse:"
+    opzioni:
+      - "Compie l'atto in ritardo di un giorno"
+      - "Non compie l'atto e non risponde per esporre le ragioni del ritardo"
+      - "Chiede chiarimenti"
+      - "Trasmette l'atto a un altro ufficio"
+    corretta: 2
+    spiegazione: "Art. 328, c. 2, c.p."
+  - domanda: "La rivelazione di segreti d'ufficio è prevista da:"
+    opzioni:
+      - "Art. 326 c.p."
+      - "Art. 314 c.p."
+      - "Art. 640 c.p."
+      - "Art. 357 c.p."
+    corretta: 1
+    spiegazione: "Art. 326 c.p."
+  - domanda: "Dopo la L. 114/2024, il traffico di influenze illecite (art. 346-bis c.p.) richiede:"
+    opzioni:
+      - "Lo sfruttamento intenzionale di relazioni esistenti con un pubblico ufficiale e un'utilità di natura economica"
+      - "Qualsiasi vanto di relazioni, anche inesistenti"
+      - "Solo una promessa verbale"
+      - "L'uso di violenza"
+    corretta: 1
+    spiegazione: "Art. 346-bis c.p. come riscritto dalla L. 114/2024."
+  - domanda: "La turbata libertà del procedimento di scelta del contraente è prevista da:"
+    opzioni:
+      - "Art. 353-bis c.p."
+      - "Art. 317 c.p."
+      - "Art. 323 c.p."
+      - "Art. 328 c.p."
+    corretta: 1
+    spiegazione: "Art. 353-bis c.p.; l'art. 353 riguarda la turbata libertà degli incanti."
+  - domanda: "Chi usa violenza o minaccia per costringere un pubblico ufficiale a fare un atto contrario ai propri doveri commette:"
+    opzioni:
+      - "Violenza o minaccia a un pubblico ufficiale (art. 336 c.p.)"
+      - "Corruzione"
+      - "Oltraggio"
+      - "Peculato"
+    corretta: 1
+    spiegazione: "Art. 336 c.p.; la resistenza a pubblico ufficiale è all'art. 337."
+  - domanda: "La legge n. 3/2019, detta 'spazzacorrotti', ha tra l'altro:"
+    opzioni:
+      - "Abrogato la concussione"
+      - "Inasprito le pene accessorie per i reati contro la PA, fino all'interdizione perpetua"
+      - "Introdotto l'abuso d'ufficio"
+      - "Depenalizzato il peculato"
+    corretta: 2
+    spiegazione: "L. 3/2019."
+  - domanda: "L'incapacità di contrattare con la PA come pena accessoria è prevista da:"
+    opzioni:
+      - "Art. 32-quater c.p."
+      - "Art. 97 Cost."
+      - "Art. 21 L. 241/1990"
+      - "Art. 53 d.lgs. 165/2001"
+    corretta: 1
+    spiegazione: "Art. 32-quater c.p."
+  - domanda: "Il peculato d'uso (art. 314, c. 2, c.p.) si ha quando il colpevole:"
+    opzioni:
+      - "Si appropria definitivamente della cosa"
+      - "Usa momentaneamente la cosa e la restituisce immediatamente dopo l'uso"
+      - "Distrugge la cosa"
+      - "Vende la cosa a terzi"
+    corretta: 2
+    spiegazione: "Art. 314, c. 2, c.p."

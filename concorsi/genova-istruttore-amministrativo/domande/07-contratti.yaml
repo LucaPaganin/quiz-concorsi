@@ -63,10 +63,10 @@ domande:
     opzioni:
       - "10"
       - "20"
-      - "35"
+      - "32"
       - "60"
     corretta: 3
-    spiegazione: Art. 18, c. 3, d.lgs. 36/2023.
+    spiegazione: Art. 18, c. 3, d.lgs. 36/2023, come modificato dal correttivo d.lgs. 209/2024 (prima erano 35 giorni).
   - domanda: Chi gestisce la Banca dati nazionale dei contratti pubblici?
     opzioni:
       - Il Ministero dell'economia
@@ -123,3 +123,243 @@ domande:
       - Solo per corrispondenza cartacea
     corretta: 2
     spiegazione: Art. 18, c. 1, d.lgs. 36/2023.
+  - domanda: "Il d.lgs. 36/2023 è entrato in vigore il:"
+    opzioni:
+      - "1° gennaio 2023"
+      - "1° aprile 2023"
+      - "1° luglio 2023"
+      - "31 dicembre 2024"
+    corretta: 2
+    spiegazione: "Art. 229 d.lgs. 36/2023: in vigore dal 1° aprile 2023, efficace dal 1° luglio 2023."
+  - domanda: "Il correttivo al codice dei contratti del 2023 è il:"
+    opzioni:
+      - "D.lgs. 50/2016"
+      - "D.lgs. 209/2024"
+      - "DL 76/2020"
+      - "D.lgs. 33/2013"
+    corretta: 2
+    spiegazione: "D.lgs. 209/2024, in vigore dal 31 dicembre 2024."
+  - domanda: "Dal 1° gennaio 2024 il ciclo di vita dei contratti pubblici è:"
+    opzioni:
+      - "Cartaceo"
+      - "Interamente digitale"
+      - "Facoltativamente digitale"
+      - "Digitale solo sopra soglia"
+    corretta: 2
+    spiegazione: "Artt. 19 ss. d.lgs. 36/2023."
+  - domanda: "Il principio della fiducia è enunciato dall'art.:"
+    opzioni:
+      - "1"
+      - "2"
+      - "3"
+      - "10"
+    corretta: 2
+    spiegazione: "Art. 2 d.lgs. 36/2023."
+  - domanda: "Il principio di tassatività delle cause di esclusione è previsto dall'art.:"
+    opzioni:
+      - "5"
+      - "8"
+      - "10"
+      - "11"
+    corretta: 3
+    spiegazione: "Art. 10 d.lgs. 36/2023."
+  - domanda: "La soglia UE 2026-2027 per gli appalti di lavori è:"
+    opzioni:
+      - "1.000.000 €"
+      - "5.404.000 €"
+      - "5.538.000 €"
+      - "216.000 €"
+    corretta: 2
+    spiegazione: "Art. 14 d.lgs. 36/2023, aggiornato dai regolamenti delegati UE per il biennio 2026-2027."
+  - domanda: "Per un Comune, la soglia UE 2026-2027 per servizi e forniture è:"
+    opzioni:
+      - "140.000 €"
+      - "216.000 €"
+      - "750.000 €"
+      - "5.404.000 €"
+    corretta: 2
+    spiegazione: "Art. 14: 216.000 € per le amministrazioni sub-centrali; 140.000 € per le autorità centrali."
+  - domanda: "La soglia UE per i servizi sociali e altri servizi specifici è:"
+    opzioni:
+      - "216.000 €"
+      - "500.000 €"
+      - "750.000 €"
+      - "1.000.000 €"
+    corretta: 3
+    spiegazione: "Art. 14 d.lgs. 36/2023."
+  - domanda: "Per lavori tra 1 milione e la soglia UE, la procedura negoziata senza bando richiede la consultazione di almeno:"
+    opzioni:
+      - "3 operatori"
+      - "5 operatori"
+      - "10 operatori"
+      - "20 operatori"
+    corretta: 3
+    spiegazione: "Art. 50, c. 1, lett. d), d.lgs. 36/2023."
+  - domanda: "Per servizi e forniture tra 140.000 € e la soglia UE, si usa la procedura negoziata senza bando con almeno:"
+    opzioni:
+      - "3 operatori"
+      - "5 operatori"
+      - "10 operatori"
+      - "Nessun operatore minimo"
+    corretta: 2
+    spiegazione: "Art. 50, c. 1, lett. e), d.lgs. 36/2023."
+  - domanda: "Nella procedura aperta sopra soglia, il termine minimo per ricevere le offerte è di:"
+    opzioni:
+      - "10 giorni"
+      - "15 giorni"
+      - "30 giorni"
+      - "52 giorni"
+    corretta: 3
+    spiegazione: "Art. 71 d.lgs. 36/2023."
+  - domanda: "Nella procedura ristretta possono presentare offerta:"
+    opzioni:
+      - "Tutti gli operatori interessati"
+      - "Solo gli operatori invitati dopo la prequalifica"
+      - "Solo le imprese con sede nel Comune"
+      - "Solo il contraente uscente"
+    corretta: 2
+    spiegazione: "Art. 72 d.lgs. 36/2023."
+  - domanda: "La garanzia definitiva è pari, di regola, al:"
+    opzioni:
+      - "2% dell'importo contrattuale"
+      - "5% dell'importo contrattuale"
+      - "10% dell'importo contrattuale"
+      - "20% dell'importo contrattuale"
+    corretta: 3
+    spiegazione: "Art. 117 d.lgs. 36/2023."
+  - domanda: "Il contratto è stipulato, di regola, entro quanti giorni dall'aggiudicazione efficace?"
+    opzioni:
+      - "10"
+      - "30"
+      - "60"
+      - "90"
+    corretta: 2
+    spiegazione: "Art. 18, c. 2, d.lgs. 36/2023."
+  - domanda: "Lo stand still NON si applica, tra l'altro:"
+    opzioni:
+      - "Agli affidamenti diretti"
+      - "Alle procedure aperte sopra soglia"
+      - "Ai contratti di lavori sopra 1 milione"
+      - "Alle procedure ristrette"
+    corretta: 1
+    spiegazione: "Art. 18, c. 3, d.lgs. 36/2023."
+  - domanda: "Per gli affidamenti diretti il contratto può essere stipulato anche:"
+    opzioni:
+      - "Oralmente"
+      - "Mediante scambio di lettere commerciali"
+      - "Con una semplice email non firmata"
+      - "Solo con atto notarile"
+    corretta: 2
+    spiegazione: "Art. 18, c. 1, d.lgs. 36/2023."
+  - domanda: "Dopo il correttivo, la revisione prezzi per i LAVORI scatta quando la variazione supera il:"
+    opzioni:
+      - "1%"
+      - "3%"
+      - "5%"
+      - "10%"
+    corretta: 2
+    spiegazione: "Art. 60 d.lgs. 36/2023 come modificato dal d.lgs. 209/2024: 3%, con riconoscimento del 90% dell'eccedenza."
+  - domanda: "Dopo il correttivo, per SERVIZI e FORNITURE la revisione prezzi riconosce, oltre la soglia del 5%:"
+    opzioni:
+      - "Il 50% dell'eccedenza"
+      - "L'80% dell'eccedenza"
+      - "Il 90% dell'eccedenza"
+      - "L'intera variazione"
+    corretta: 2
+    spiegazione: "Art. 60 d.lgs. 36/2023 come modificato dal d.lgs. 209/2024."
+  - domanda: "Il soccorso istruttorio serve a:"
+    opzioni:
+      - "Integrare documentazione mancante o incompleta"
+      - "Cambiare l'offerta economica dopo la scadenza"
+      - "Escludere automaticamente un concorrente"
+      - "Nominare la commissione"
+    corretta: 1
+    spiegazione: "Art. 101 d.lgs. 36/2023."
+  - domanda: "Con l'avvalimento un operatore economico:"
+    opzioni:
+      - "Si affida ai requisiti di un altro soggetto per partecipare"
+      - "Cede il contratto dopo la stipula"
+      - "Rinuncia alla gara"
+      - "Chiede la revisione dei prezzi"
+    corretta: 1
+    spiegazione: "Art. 104 d.lgs. 36/2023."
+  - domanda: "Le offerte anormalmente basse sono disciplinate dall'art.:"
+    opzioni:
+      - "94"
+      - "101"
+      - "108"
+      - "110"
+    corretta: 4
+    spiegazione: "Art. 110 d.lgs. 36/2023."
+  - domanda: "Le cause di esclusione NON automatiche sono disciplinate dall'art.:"
+    opzioni:
+      - "94"
+      - "95"
+      - "101"
+      - "117"
+    corretta: 2
+    spiegazione: "Art. 95 d.lgs. 36/2023."
+  - domanda: "La commissione giudicatrice è nominata quando il criterio di aggiudicazione è:"
+    opzioni:
+      - "Il minor prezzo"
+      - "L'offerta economicamente più vantaggiosa"
+      - "Il sorteggio"
+      - "L'affidamento diretto"
+    corretta: 2
+    spiegazione: "Art. 93 d.lgs. 36/2023."
+  - domanda: "Il criterio del minor prezzo è adatto in particolare per:"
+    opzioni:
+      - "Servizi e forniture con caratteristiche standardizzate"
+      - "Servizi di ingegneria sopra 140.000 €"
+      - "Servizi ad alta intensità di manodopera"
+      - "Servizi sociali"
+    corretta: 1
+    spiegazione: "Art. 108, c. 3, d.lgs. 36/2023."
+  - domanda: "Il programma triennale degli acquisti di beni e servizi comprende gli acquisti di importo pari o superiore a:"
+    opzioni:
+      - "40.000 €"
+      - "140.000 €"
+      - "216.000 €"
+      - "1.000.000 €"
+    corretta: 2
+    spiegazione: "Art. 37 d.lgs. 36/2023."
+  - domanda: "La qualificazione delle stazioni appaltanti è necessaria, per i lavori, sopra:"
+    opzioni:
+      - "40.000 €"
+      - "150.000 €"
+      - "500.000 €"
+      - "5.404.000 €"
+    corretta: 3
+    spiegazione: "Art. 62 d.lgs. 36/2023."
+  - domanda: "Il MePA si usa per gli acquisti di beni e servizi di importo:"
+    opzioni:
+      - "Da 5.000 € alla soglia UE"
+      - "Solo sopra la soglia UE"
+      - "Solo sotto 1.000 €"
+      - "Solo per i lavori"
+    corretta: 1
+    spiegazione: "Art. 1, c. 450, L. 296/2006."
+  - domanda: "Il principio di rotazione può essere derogato per gli affidamenti di importo inferiore a:"
+    opzioni:
+      - "1.000 €"
+      - "5.000 €"
+      - "40.000 €"
+      - "140.000 €"
+    corretta: 2
+    spiegazione: "Art. 49, c. 6, d.lgs. 36/2023."
+  - domanda: "La tracciabilità dei flussi finanziari negli appalti è disciplinata da:"
+    opzioni:
+      - "L. 241/1990"
+      - "L. 136/2010"
+      - "L. 190/2012"
+      - "D.lgs. 33/2013"
+    corretta: 2
+    spiegazione: "Art. 3 L. 136/2010."
+  - domanda: "I pareri di precontenzioso sono resi da:"
+    opzioni:
+      - "Il TAR"
+      - "L'ANAC"
+      - "La Corte dei conti"
+      - "CONSIP"
+    corretta: 2
+    spiegazione: "Art. 220 d.lgs. 36/2023."

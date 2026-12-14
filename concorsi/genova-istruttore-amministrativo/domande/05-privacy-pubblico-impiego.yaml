@@ -115,3 +115,259 @@ domande:
       - Della dirigenza
     corretta: 2
     spiegazione: "Le aree sono: Operatori, Operatori esperti, Istruttori, Funzionari e EQ (ex categoria C per gli istruttori)."
+  - domanda: "Il GDPR è entrato in vigore il:"
+    opzioni:
+      - "24 maggio 2016"
+      - "25 maggio 2018"
+      - "1° gennaio 2019"
+      - "19 settembre 2018"
+    corretta: 1
+    spiegazione: "Art. 99 GDPR: in vigore dal 24 maggio 2016, applicabile dal 25 maggio 2018."
+  - domanda: "Secondo il GDPR, il titolare del trattamento è:"
+    opzioni:
+      - "Chi decide finalità e mezzi del trattamento"
+      - "Il dipendente che materialmente inserisce i dati"
+      - "Il fornitore esterno del software"
+      - "Il Garante privacy"
+    corretta: 1
+    spiegazione: "Art. 4, n. 7, GDPR. In un Comune il titolare è l'ente."
+  - domanda: "Il fornitore esterno che tratta dati per conto del Comune è:"
+    opzioni:
+      - "Il titolare"
+      - "Il responsabile del trattamento"
+      - "Il DPO"
+      - "Un contitolare necessario"
+    corretta: 2
+    spiegazione: "Art. 28 GDPR: il responsabile tratta i dati per conto del titolare, in base a un contratto."
+  - domanda: "In un Comune, chi è il titolare del trattamento dei dati?"
+    opzioni:
+      - "Il sindaco come persona fisica"
+      - "Il segretario comunale"
+      - "L'ente Comune"
+      - "Il DPO"
+    corretta: 3
+    spiegazione: "Titolare è l'ente nel suo complesso."
+  - domanda: "Quale tra questi è un principio dell'art. 5 GDPR?"
+    opzioni:
+      - "Minimizzazione dei dati"
+      - "Massima diffusione"
+      - "Conservazione illimitata"
+      - "Silenzio-assenso"
+    corretta: 1
+    spiegazione: "Art. 5, par. 1, lett. c), GDPR."
+  - domanda: "Il principio di 'responsabilizzazione' (accountability) significa che il titolare:"
+    opzioni:
+      - "Deve poter dimostrare di rispettare i principi del GDPR"
+      - "Risponde solo se il Garante lo chiede"
+      - "Può delegare ogni responsabilità al DPO"
+      - "È esonerato se usa un fornitore esterno"
+    corretta: 1
+    spiegazione: "Art. 5, par. 2, GDPR."
+  - domanda: "La base giuridica che una PA NON può usare per i propri compiti pubblici è:"
+    opzioni:
+      - "L'obbligo legale"
+      - "Il compito di interesse pubblico"
+      - "Il legittimo interesse"
+      - "L'esercizio di pubblici poteri"
+    corretta: 3
+    spiegazione: "Art. 6, par. 1, ultimo periodo, GDPR: il legittimo interesse non vale per i trattamenti delle autorità pubbliche nell'esecuzione dei loro compiti."
+  - domanda: "I dati relativi a condanne penali e reati sono disciplinati da:"
+    opzioni:
+      - "Art. 9 GDPR"
+      - "Art. 10 GDPR"
+      - "Art. 15 GDPR"
+      - "Art. 33 GDPR"
+    corretta: 2
+    spiegazione: "Art. 10 GDPR (dati giudiziari). L'art. 9 riguarda le categorie particolari."
+  - domanda: "Il diritto di accesso dell'interessato ai propri dati è previsto dall'art.:"
+    opzioni:
+      - "13 GDPR"
+      - "15 GDPR"
+      - "17 GDPR"
+      - "20 GDPR"
+    corretta: 2
+    spiegazione: "Art. 15 GDPR."
+  - domanda: "Il diritto alla portabilità dei dati è previsto dall'art.:"
+    opzioni:
+      - "16 GDPR"
+      - "18 GDPR"
+      - "20 GDPR"
+      - "22 GDPR"
+    corretta: 3
+    spiegazione: "Art. 20 GDPR."
+  - domanda: "Se la richiesta dell'interessato è complessa, il termine di risposta può essere prorogato di:"
+    opzioni:
+      - "15 giorni"
+      - "1 mese"
+      - "2 mesi"
+      - "6 mesi"
+    corretta: 3
+    spiegazione: "Art. 12, par. 3, GDPR: 1 mese, prorogabile di 2 mesi avvisando l'interessato."
+  - domanda: "Il registro delle attività di trattamento è previsto dall'art.:"
+    opzioni:
+      - "25 GDPR"
+      - "30 GDPR"
+      - "35 GDPR"
+      - "37 GDPR"
+    corretta: 2
+    spiegazione: "Art. 30 GDPR."
+  - domanda: "La valutazione d'impatto sulla protezione dei dati (DPIA) è richiesta:"
+    opzioni:
+      - "Per ogni trattamento"
+      - "Per i trattamenti che presentano un rischio elevato"
+      - "Solo per le imprese private"
+      - "Solo su richiesta dell'interessato"
+    corretta: 2
+    spiegazione: "Art. 35 GDPR."
+  - domanda: "Quando un data breach presenta un rischio elevato per i diritti delle persone, il titolare deve anche:"
+    opzioni:
+      - "Comunicarlo agli interessati"
+      - "Chiudere l'ufficio"
+      - "Denunciarlo alla Corte dei conti"
+      - "Nominare un nuovo DPO"
+    corretta: 1
+    spiegazione: "Art. 34 GDPR."
+  - domanda: "Il Garante per la protezione dei dati personali è un organo:"
+    opzioni:
+      - "Monocratico nominato dal Governo"
+      - "Collegiale di 4 componenti eletti dal Parlamento"
+      - "Collegiale di 5 componenti nominati dal Presidente della Repubblica"
+      - "Interno al Ministero della giustizia"
+    corretta: 2
+    spiegazione: "Art. 153 d.lgs. 196/2003."
+  - domanda: "I dati relativi alla salute, nelle pubblicazioni di un ente pubblico:"
+    opzioni:
+      - "Si possono diffondere se pertinenti"
+      - "Non possono essere diffusi"
+      - "Si pubblicano solo per 15 giorni"
+      - "Si pubblicano previo parere del DPO"
+    corretta: 2
+    spiegazione: "Art. 2-septies, c. 8, d.lgs. 196/2003."
+  - domanda: "'Privacy by design e by default' è un obbligo previsto dall'art.:"
+    opzioni:
+      - "5 GDPR"
+      - "25 GDPR"
+      - "28 GDPR"
+      - "83 GDPR"
+    corretta: 2
+    spiegazione: "Art. 25 GDPR."
+  - domanda: "La sanzione amministrativa massima prevista dal GDPR è:"
+    opzioni:
+      - "1 milione di euro"
+      - "10 milioni di euro o 2% del fatturato"
+      - "20 milioni di euro o 4% del fatturato mondiale"
+      - "50 milioni di euro"
+    corretta: 3
+    spiegazione: "Art. 83, par. 5, GDPR."
+  - domanda: "Secondo l'art. 98 della Costituzione, i pubblici impiegati sono:"
+    opzioni:
+      - "Al servizio del Governo"
+      - "Al servizio esclusivo della Nazione"
+      - "Al servizio del partito di maggioranza"
+      - "Al servizio dell'ente che li paga"
+    corretta: 2
+    spiegazione: "Art. 98 Cost."
+  - domanda: "Il rapporto di lavoro dei dipendenti pubblici 'privatizzati' è regolato:"
+    opzioni:
+      - "Solo da leggi speciali di diritto pubblico"
+      - "Dal codice civile, dalle leggi sul lavoro nell'impresa e dai contratti collettivi"
+      - "Solo dai regolamenti dell'ente"
+      - "Dal codice penale"
+    corretta: 2
+    spiegazione: "Art. 2, c. 2, d.lgs. 165/2001."
+  - domanda: "Le controversie di lavoro dei dipendenti pubblici privatizzati sono di competenza:"
+    opzioni:
+      - "Del TAR"
+      - "Del giudice ordinario in funzione di giudice del lavoro"
+      - "Della Corte dei conti"
+      - "Del Consiglio di Stato"
+    corretta: 2
+    spiegazione: "Art. 63 d.lgs. 165/2001."
+  - domanda: "Le controversie sulle procedure concorsuali per l'assunzione sono di competenza:"
+    opzioni:
+      - "Del giudice amministrativo"
+      - "Del giudice del lavoro"
+      - "Della Corte dei conti"
+      - "Del giudice di pace"
+    corretta: 1
+    spiegazione: "Art. 63, c. 4, d.lgs. 165/2001."
+  - domanda: "Secondo il d.lgs. 165/2001, ai dirigenti spetta:"
+    opzioni:
+      - "L'indirizzo politico-amministrativo"
+      - "La gestione finanziaria, tecnica e amministrativa"
+      - "L'approvazione del bilancio"
+      - "La nomina della giunta"
+    corretta: 2
+    spiegazione: "Art. 4, c. 2, d.lgs. 165/2001."
+  - domanda: "L'assegnazione a mansioni superiori per vacanza del posto in organico è possibile per non più di:"
+    opzioni:
+      - "3 mesi"
+      - "6 mesi, prorogabili a 12 se sono avviate le procedure per coprire il posto"
+      - "2 anni"
+      - "Senza limiti"
+    corretta: 2
+    spiegazione: "Art. 52, c. 2, lett. a), d.lgs. 165/2001."
+  - domanda: "Su quale portale si pubblicano i bandi di concorso delle PA?"
+    opzioni:
+      - "Gazzetta Ufficiale soltanto"
+      - "inPA"
+      - "MePA"
+      - "Amministrazione trasparente soltanto"
+    corretta: 2
+    spiegazione: "Art. 35-ter d.lgs. 165/2001 e DPR 487/1994 come modificato dal DPR 82/2023."
+  - domanda: "La responsabilità amministrativo-contabile del dipendente pubblico per danno erariale richiede:"
+    opzioni:
+      - "Qualsiasi colpa, anche lieve"
+      - "Dolo o colpa grave"
+      - "Solo il dolo"
+      - "Nessun elemento soggettivo"
+    corretta: 2
+    spiegazione: "Art. 1, c. 1, L. 20/1994."
+  - domanda: "Il giudizio sulla responsabilità per danno erariale spetta:"
+    opzioni:
+      - "Al TAR"
+      - "Alla Corte dei conti"
+      - "All'ANAC"
+      - "All'Ufficio procedimenti disciplinari"
+    corretta: 2
+    spiegazione: "La giurisdizione contabile è della Corte dei conti (art. 103 Cost.)."
+  - domanda: "Secondo l'art. 28 Cost., per gli atti compiuti in violazione di diritti, funzionari e dipendenti pubblici:"
+    opzioni:
+      - "Non rispondono mai personalmente"
+      - "Sono direttamente responsabili, e la responsabilità civile si estende allo Stato e agli enti"
+      - "Rispondono solo davanti alla Corte costituzionale"
+      - "Rispondono solo se dirigenti"
+    corretta: 2
+    spiegazione: "Art. 28 Cost."
+  - domanda: "Nel CCNL Funzioni Locali 2019-2021 le aree del personale sono:"
+    opzioni:
+      - "Tre: A, B, C"
+      - "Quattro: Operatori, Operatori esperti, Istruttori, Funzionari e EQ"
+      - "Cinque: A, B, C, D, Dirigenza"
+      - "Due: comparto e dirigenza"
+    corretta: 2
+    spiegazione: "CCNL 16/11/2022, ordinamento professionale."
+  - domanda: "L'area degli Istruttori corrisponde alla vecchia categoria:"
+    opzioni:
+      - "B"
+      - "C"
+      - "D"
+      - "A"
+    corretta: 2
+    spiegazione: "CCNL Funzioni Locali 2019-2021, tabella di trasposizione."
+  - domanda: "Il pantouflage (art. 53, c. 16-ter, d.lgs. 165/2001) vieta ai dipendenti che hanno esercitato poteri autoritativi o negoziali di lavorare per i privati destinatari di quei poteri per:"
+    opzioni:
+      - "1 anno dalla cessazione"
+      - "3 anni dalla cessazione"
+      - "5 anni dalla cessazione"
+      - "Tutta la vita"
+    corretta: 2
+    spiegazione: "Art. 53, c. 16-ter, d.lgs. 165/2001."
+  - domanda: "Il dipendente pubblico, per svolgere un incarico retribuito presso un altro ente:"
+    opzioni:
+      - "Non ha bisogno di nulla"
+      - "Deve essere previamente autorizzato dalla propria amministrazione"
+      - "Deve solo comunicarlo dopo averlo svolto"
+      - "Deve chiedere il parere dell'ANAC"
+    corretta: 2
+    spiegazione: "Art. 53, c. 7, d.lgs. 165/2001."

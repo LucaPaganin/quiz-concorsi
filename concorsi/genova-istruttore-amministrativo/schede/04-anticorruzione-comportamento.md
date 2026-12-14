@@ -38,7 +38,7 @@ fonti:
 | Articolo | Regola |
 |---|---|
 | **Art. 4** Regali | Solo regali d'uso di **modico valore**, **non oltre 150 euro** come indicazione generale (anche sotto forma di sconto); i codici degli enti possono fissare limiti più bassi. Non si chiedono mai. Quelli non ammessi vanno messi a disposizione dell'amministrazione. |
-| **Art. 5** Associazioni | Comunicare **entro 90 giorni** l'adesione ad associazioni i cui interessi possono interferire con l'ufficio. **Non** vale per partiti politici e sindacati. |
+| **Art. 5** Associazioni | Comunicare **tempestivamente** l'adesione ad associazioni i cui interessi possono interferire con l'ufficio (il codice nazionale non fissa giorni; i codici degli enti possono farlo). **Non** vale per partiti politici e sindacati. |
 | **Art. 6** Interessi finanziari | Comunicare i rapporti di collaborazione retribuiti con privati negli ultimi 3 anni; astenersi in caso di conflitto. |
 | **Art. 7** Astensione | Astenersi da decisioni che coinvolgono interessi propri, di **parenti e affini entro il secondo grado**, del **coniuge** o di **conviventi**, e in ogni caso di gravi ragioni di convenienza. Decide il responsabile dell'ufficio. |
 | **Art. 8** Prevenzione della corruzione | Rispettare le misure del piano e collaborare con l'RPCT; segnalare gli illeciti. |

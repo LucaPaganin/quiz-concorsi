@@ -122,3 +122,155 @@ domande:
       - 180°
     corretta: 2
     spiegazione: Ogni ora corrisponde a 30°; 3 × 30 = 90.
+  - domanda: "Completa la serie: 3, 6, 12, 24, ?"
+    opzioni:
+      - "36"
+      - "42"
+      - "48"
+      - "30"
+    corretta: 3
+    spiegazione: "Ogni termine è il doppio del precedente."
+  - domanda: "Completa la serie: 100, 95, 85, 70, ?"
+    opzioni:
+      - "55"
+      - "50"
+      - "60"
+      - "45"
+    corretta: 2
+    spiegazione: "Si sottrae 5, 10, 15, poi 20."
+  - domanda: "Completa la serie: 1, 4, 9, 16, 25, ?"
+    opzioni:
+      - "30"
+      - "36"
+      - "49"
+      - "32"
+    corretta: 2
+    spiegazione: "Quadrati: 6² = 36."
+  - domanda: "Qual è la negazione di 'Qualche dipendente è in ferie'?"
+    opzioni:
+      - "Tutti i dipendenti sono in ferie"
+      - "Nessun dipendente è in ferie"
+      - "Qualche dipendente non è in ferie"
+      - "Almeno un dipendente è in ferie"
+    corretta: 2
+    spiegazione: "La negazione di 'qualche' è 'nessuno'."
+  - domanda: "'Se studio, supero il concorso.' Non ho superato il concorso. Quindi:"
+    opzioni:
+      - "Ho studiato"
+      - "Non ho studiato"
+      - "Non si può dire nulla"
+      - "Supererò il prossimo"
+    corretta: 2
+    spiegazione: "Modus tollens: se non Q allora non P."
+  - domanda: "Nessun A è B. Tutti i C sono A. Quindi:"
+    opzioni:
+      - "Tutti i C sono B"
+      - "Nessun C è B"
+      - "Alcuni C sono B"
+      - "Nessun B è A tranne i C"
+    corretta: 2
+    spiegazione: "I C stanno dentro A, che non ha elementi in comune con B."
+  - domanda: "Un capitale di 1.000 euro rende il 5% annuo semplice. Dopo 3 anni gli interessi sono:"
+    opzioni:
+      - "50 euro"
+      - "150 euro"
+      - "157,63 euro"
+      - "300 euro"
+    corretta: 2
+    spiegazione: "1.000 × 0,05 × 3 = 150."
+  - domanda: "Il 15% di 240 è:"
+    opzioni:
+      - "24"
+      - "30"
+      - "36"
+      - "40"
+    corretta: 3
+    spiegazione: "240 × 0,15 = 36."
+  - domanda: "Se 4 penne costano 6 euro, quanto costano 10 penne?"
+    opzioni:
+      - "12 euro"
+      - "15 euro"
+      - "18 euro"
+      - "24 euro"
+    corretta: 2
+    spiegazione: "1 penna = 1,50 euro; 10 × 1,50 = 15."
+  - domanda: "Un'auto percorre 180 km in 2 ore e 15 minuti. Qual è la velocità media?"
+    opzioni:
+      - "75 km/h"
+      - "80 km/h"
+      - "85 km/h"
+      - "90 km/h"
+    corretta: 2
+    spiegazione: "180 / 2,25 = 80."
+  - domanda: "Medico sta a ospedale come insegnante sta a:"
+    opzioni:
+      - "Libro"
+      - "Scuola"
+      - "Studente"
+      - "Lavagna"
+    corretta: 2
+    spiegazione: "Luogo di lavoro."
+  - domanda: "Quale parola NON appartiene al gruppo?"
+    opzioni:
+      - "Sindaco"
+      - "Giunta"
+      - "Consiglio"
+      - "Tribunale"
+    corretta: 4
+    spiegazione: "Gli altri sono organi del Comune."
+  - domanda: "Quante sono le possibili combinazioni di 3 cifre (da 0 a 9), anche ripetute?"
+    opzioni:
+      - "100"
+      - "720"
+      - "1.000"
+      - "999"
+    corretta: 3
+    spiegazione: "10 × 10 × 10 = 1.000."
+  - domanda: "In un'urna ci sono 3 palline rosse e 7 blu. Qual è la probabilità di estrarre una rossa?"
+    opzioni:
+      - "3/7"
+      - "3/10"
+      - "7/10"
+      - "1/3"
+    corretta: 2
+    spiegazione: "Casi favorevoli 3 su 10 possibili."
+  - domanda: "Oggi è martedì. Che giorno sarà fra 30 giorni?"
+    opzioni:
+      - "Martedì"
+      - "Mercoledì"
+      - "Giovedì"
+      - "Venerdì"
+    corretta: 3
+    spiegazione: "30 = 4 settimane + 2 giorni: martedì + 2 = giovedì."
+  - domanda: "Anna è più alta di Bruno. Carlo è più basso di Bruno. Chi è il più basso?"
+    opzioni:
+      - "Anna"
+      - "Bruno"
+      - "Carlo"
+      - "Non si può stabilire"
+    corretta: 3
+    spiegazione: "Anna > Bruno > Carlo."
+  - domanda: "Qual è il minimo comune multiplo di 6 e 8?"
+    opzioni:
+      - "12"
+      - "24"
+      - "48"
+      - "14"
+    corretta: 2
+    spiegazione: "6 = 2·3, 8 = 2³; mcm = 2³·3 = 24."
+  - domanda: "'Tutti i funzionari sono laureati' è vera. Quale è sicuramente vera?"
+    opzioni:
+      - "Tutti i laureati sono funzionari"
+      - "Chi non è laureato non è funzionario"
+      - "Nessun laureato è funzionario"
+      - "Alcuni funzionari non sono laureati"
+    corretta: 2
+    spiegazione: "Contronominale: se non laureato, allora non funzionario."
+  - domanda: "Un prezzo passa da 50 a 60 euro. L'aumento percentuale è:"
+    opzioni:
+      - "10%"
+      - "16,7%"
+      - "20%"
+      - "25%"
+    corretta: 3
+    spiegazione: "10 / 50 = 20%."

@@ -147,3 +147,259 @@ domande:
       - Al difensore civico regionale soltanto
     corretta: 1
     spiegazione: "Art. 2, c. 9-bis e 9-ter, L. 241/1990: il sostituto conclude il procedimento in un termine pari alla metà di quello originario."
+  - domanda: "Quando non adotta atti di natura autoritativa, la PA agisce secondo:"
+    opzioni:
+      - "Le norme di diritto privato, salvo che la legge disponga diversamente"
+      - "Esclusivamente il diritto pubblico"
+      - "Le circolari ministeriali"
+      - "Il codice penale"
+    corretta: 1
+    spiegazione: "Art. 1, c. 1-bis, L. 241/1990."
+  - domanda: "Il divieto di aggravamento del procedimento significa che la PA:"
+    opzioni:
+      - "Non può aggravare il procedimento se non per straordinarie e motivate esigenze imposte dallo svolgimento dell'istruttoria"
+      - "Non può mai chiedere documenti"
+      - "Deve concludere sempre in 10 giorni"
+      - "Non può respingere le istanze"
+    corretta: 1
+    spiegazione: "Art. 1, c. 2, L. 241/1990."
+  - domanda: "I rapporti tra cittadino e PA sono improntati, secondo l'art. 1, c. 2-bis, L. 241/1990, ai principi di:"
+    opzioni:
+      - "Collaborazione e buona fede"
+      - "Gerarchia e obbedienza"
+      - "Segretezza e discrezionalità"
+      - "Onerosità e reciprocità"
+    corretta: 1
+    spiegazione: "Art. 1, c. 2-bis, L. 241/1990."
+  - domanda: "Se un'istanza è manifestamente irricevibile o infondata, la PA:"
+    opzioni:
+      - "Può non rispondere"
+      - "Conclude il procedimento con un provvedimento espresso redatto in forma semplificata"
+      - "Deve archiviarla senza comunicazioni"
+      - "La trasmette al TAR"
+    corretta: 2
+    spiegazione: "Art. 2, c. 1, L. 241/1990."
+  - domanda: "I termini del procedimento possono essere sospesi, per acquisire informazioni o certificazioni non in possesso della PA:"
+    opzioni:
+      - "Più volte, senza limiti"
+      - "Una sola volta e per un periodo non superiore a 30 giorni"
+      - "Una sola volta per 90 giorni"
+      - "Mai"
+    corretta: 2
+    spiegazione: "Art. 2, c. 7, L. 241/1990."
+  - domanda: "Il ricorso contro il silenzio-inadempimento della PA può essere proposto:"
+    opzioni:
+      - "Solo dopo un anno"
+      - "Finché perdura l'inadempimento e comunque non oltre un anno dalla scadenza del termine"
+      - "Entro 30 giorni dalla scadenza"
+      - "Entro 5 anni"
+    corretta: 2
+    spiegazione: "Art. 2, c. 8, L. 241/1990 e art. 31 c.p.a."
+  - domanda: "Il titolare del potere sostitutivo conclude il procedimento entro un termine pari:"
+    opzioni:
+      - "Al doppio di quello originario"
+      - "Alla metà di quello originario"
+      - "A 10 giorni"
+      - "A quello originario"
+    corretta: 2
+    spiegazione: "Art. 2, c. 9-ter, L. 241/1990."
+  - domanda: "Il risarcimento del danno ingiusto causato dall'inosservanza dolosa o colposa del termine del procedimento è previsto da:"
+    opzioni:
+      - "Art. 2-bis L. 241/1990"
+      - "Art. 21-nonies L. 241/1990"
+      - "Art. 10-bis L. 241/1990"
+      - "Art. 97 Cost."
+    corretta: 1
+    spiegazione: "Art. 2-bis L. 241/1990."
+  - domanda: "La motivazione per relationem è:"
+    opzioni:
+      - "Vietata"
+      - "Ammessa, se l'atto richiamato è indicato e reso disponibile"
+      - "Ammessa solo per gli atti normativi"
+      - "Ammessa solo con il consenso dell'interessato"
+    corretta: 2
+    spiegazione: "Art. 3, c. 3, L. 241/1990."
+  - domanda: "La motivazione del provvedimento deve indicare:"
+    opzioni:
+      - "I presupposti di fatto e le ragioni giuridiche che hanno determinato la decisione, in relazione alle risultanze dell'istruttoria"
+      - "Solo la norma applicata"
+      - "Solo il nome del responsabile"
+      - "Solo la data"
+    corretta: 1
+    spiegazione: "Art. 3, c. 1, L. 241/1990."
+  - domanda: "Se l'organo competente per l'adozione del provvedimento finale si discosta dalle risultanze dell'istruttoria del responsabile del procedimento:"
+    opzioni:
+      - "Non deve dare spiegazioni"
+      - "Deve indicarne la motivazione nel provvedimento finale"
+      - "Deve chiedere il parere del TAR"
+      - "L'atto è nullo"
+    corretta: 2
+    spiegazione: "Art. 6, c. 1, lett. e), L. 241/1990."
+  - domanda: "In caso di conflitto di interessi, anche potenziale, il responsabile del procedimento deve:"
+    opzioni:
+      - "Proseguire comunque"
+      - "Astenersi e segnalare la situazione"
+      - "Chiedere un compenso aggiuntivo"
+      - "Informare solo il sindaco a fine procedimento"
+    corretta: 2
+    spiegazione: "Art. 6-bis L. 241/1990."
+  - domanda: "La comunicazione di avvio del procedimento NON deve indicare:"
+    opzioni:
+      - "L'amministrazione competente"
+      - "L'oggetto del procedimento"
+      - "Il nome del funzionario che ha predisposto la modulistica"
+      - "L'ufficio e la persona responsabile del procedimento"
+    corretta: 3
+    spiegazione: "Art. 8 L. 241/1990: amministrazione competente, oggetto, ufficio e responsabile, data di conclusione e rimedi, ufficio dove prendere visione degli atti."
+  - domanda: "Possono intervenire nel procedimento (art. 9 L. 241/1990):"
+    opzioni:
+      - "Solo i destinatari del provvedimento"
+      - "Qualunque soggetto, anche associazioni e comitati, portatore di interessi pubblici o privati cui possa derivare un pregiudizio"
+      - "Solo gli avvocati"
+      - "Solo i residenti nel Comune"
+    corretta: 2
+    spiegazione: "Art. 9 L. 241/1990."
+  - domanda: "Il preavviso di rigetto (art. 10-bis) si applica:"
+    opzioni:
+      - "A tutti i procedimenti"
+      - "Solo ai procedimenti a istanza di parte"
+      - "Solo ai procedimenti d'ufficio"
+      - "Solo ai procedimenti tributari"
+    corretta: 2
+    spiegazione: "Art. 10-bis L. 241/1990."
+  - domanda: "La comunicazione dei motivi ostativi all'accoglimento dell'istanza:"
+    opzioni:
+      - "Interrompe definitivamente il procedimento"
+      - "Sospende i termini di conclusione del procedimento"
+      - "Non ha effetti sui termini"
+      - "Fa scattare il silenzio-assenso"
+    corretta: 2
+    spiegazione: "Art. 10-bis L. 241/1990."
+  - domanda: "Le norme sulla partecipazione al procedimento NON si applicano:"
+    opzioni:
+      - "Ai procedimenti a istanza di parte"
+      - "All'attività diretta all'emanazione di atti normativi, amministrativi generali, di pianificazione e programmazione"
+      - "Ai procedimenti di autorizzazione"
+      - "Ai procedimenti sanzionatori"
+    corretta: 2
+    spiegazione: "Art. 13 L. 241/1990 (esclusi anche i procedimenti tributari)."
+  - domanda: "La PA può recedere unilateralmente da un accordo ex art. 11 L. 241/1990:"
+    opzioni:
+      - "Mai"
+      - "Per sopravvenuti motivi di pubblico interesse, salvo l'obbligo di liquidare un indennizzo"
+      - "Liberamente senza indennizzo"
+      - "Solo con il consenso del privato"
+    corretta: 2
+    spiegazione: "Art. 11, c. 4, L. 241/1990."
+  - domanda: "I pareri obbligatori degli organi consultivi devono essere resi, di regola, entro:"
+    opzioni:
+      - "10 giorni"
+      - "20 giorni"
+      - "45 giorni"
+      - "90 giorni"
+    corretta: 2
+    spiegazione: "Art. 16, c. 1, L. 241/1990."
+  - domanda: "Con il DL 19/2026, nella conferenza di servizi semplificata il termine per le determinazioni delle amministrazioni coinvolte è, di regola, di:"
+    opzioni:
+      - "15 giorni"
+      - "30 giorni"
+      - "45 giorni"
+      - "90 giorni"
+    corretta: 2
+    spiegazione: "Art. 14-bis L. 241/1990 come modificato dal DL 19/2026: 30 giorni, 60 se sono coinvolte amministrazioni preposte a tutela ambientale, paesaggistica, culturale o della salute."
+  - domanda: "Nella conferenza di servizi, la mancata comunicazione della determinazione entro il termine equivale a:"
+    opzioni:
+      - "Dissenso"
+      - "Assenso senza condizioni"
+      - "Sospensione del procedimento"
+      - "Rinvio al Consiglio dei ministri"
+    corretta: 2
+    spiegazione: "Art. 14-bis L. 241/1990."
+  - domanda: "Decorso il termine per l'adozione dei provvedimenti inibitori sulla SCIA, la PA può intervenire:"
+    opzioni:
+      - "Liberamente in ogni momento"
+      - "Solo in presenza delle condizioni dell'annullamento d'ufficio (art. 21-nonies)"
+      - "Mai più"
+      - "Solo con il consenso del privato"
+    corretta: 2
+    spiegazione: "Art. 19, c. 4, L. 241/1990."
+  - domanda: "Il silenzio-assenso dell'art. 20 L. 241/1990 opera nei procedimenti:"
+    opzioni:
+      - "D'ufficio"
+      - "A istanza di parte"
+      - "Sanzionatori"
+      - "Disciplinari"
+    corretta: 2
+    spiegazione: "Art. 20, c. 1, L. 241/1990."
+  - domanda: "Dopo il DL 19/2026, quando si forma il silenzio-assenso la PA deve:"
+    opzioni:
+      - "Non fare nulla"
+      - "Rilasciare d'ufficio, in via telematica, un'attestazione dell'accoglimento della domanda"
+      - "Chiedere al privato di ripresentare l'istanza"
+      - "Pubblicare l'atto in Gazzetta Ufficiale"
+    corretta: 2
+    spiegazione: "Art. 20, c. 2-bis, L. 241/1990, come modificato dal DL 19/2026."
+  - domanda: "Quale tra questi NON è un elemento essenziale del provvedimento amministrativo?"
+    opzioni:
+      - "Il soggetto"
+      - "L'oggetto"
+      - "Il termine"
+      - "La forma"
+    corretta: 3
+    spiegazione: "Il termine è un elemento accidentale, come la condizione e l'onere."
+  - domanda: "L'esecutorietà del provvedimento amministrativo consiste:"
+    opzioni:
+      - "Nella possibilità per la PA di imporne coattivamente l'adempimento, nei casi e con le modalità previsti dalla legge"
+      - "Nell'obbligo di pubblicarlo"
+      - "Nella sua impugnabilità"
+      - "Nella necessità del consenso del destinatario"
+    corretta: 1
+    spiegazione: "Art. 21-ter L. 241/1990."
+  - domanda: "La revoca del provvedimento produce effetti:"
+    opzioni:
+      - "Retroattivi (ex tunc)"
+      - "Solo per il futuro (ex nunc)"
+      - "Solo se confermata dal giudice"
+      - "Solo per i terzi"
+    corretta: 2
+    spiegazione: "Art. 21-quinquies L. 241/1990: il provvedimento revocato diventa inidoneo a produrre ulteriori effetti."
+  - domanda: "La revoca riguarda un provvedimento:"
+    opzioni:
+      - "Illegittimo"
+      - "Legittimo ma non più opportuno"
+      - "Nullo"
+      - "Inesistente"
+    corretta: 2
+    spiegazione: "La revoca è un giudizio di opportunità; l'annullamento d'ufficio riguarda l'illegittimità."
+  - domanda: "Lo sviamento di potere è una figura sintomatica di:"
+    opzioni:
+      - "Incompetenza"
+      - "Eccesso di potere"
+      - "Violazione di legge"
+      - "Nullità"
+    corretta: 2
+    spiegazione: "Altre figure: travisamento dei fatti, difetto di istruttoria, illogicità, contraddittorietà, disparità di trattamento."
+  - domanda: "L'atto adottato in difetto assoluto di attribuzione (incompetenza assoluta) è:"
+    opzioni:
+      - "Annullabile"
+      - "Nullo"
+      - "Valido"
+      - "Revocabile soltanto"
+    corretta: 2
+    spiegazione: "Art. 21-septies L. 241/1990; l'incompetenza relativa rende invece l'atto annullabile."
+  - domanda: "Il ricorso gerarchico contro un atto amministrativo si propone entro:"
+    opzioni:
+      - "30 giorni"
+      - "60 giorni"
+      - "120 giorni"
+      - "1 anno"
+    corretta: 1
+    spiegazione: "DPR 1199/1971, art. 2."
+  - domanda: "Il ricorso straordinario al Presidente della Repubblica si propone entro:"
+    opzioni:
+      - "30 giorni"
+      - "60 giorni"
+      - "120 giorni"
+      - "180 giorni"
+    corretta: 3
+    spiegazione: "DPR 1199/1971, art. 9; il ricorso al TAR invece entro 60 giorni."

@@ -139,3 +139,259 @@ domande:
       - Dopo il controllo del prefetto
     corretta: 2
     spiegazione: Art. 134, c. 3, TUEL. L'immediata eseguibilità richiede il voto della maggioranza dei componenti (c. 4).
+  - domanda: "Secondo l'art. 5 della Costituzione, la Repubblica:"
+    opzioni:
+      - "Riconosce e promuove le autonomie locali"
+      - "Accentra tutte le funzioni nello Stato"
+      - "Riconosce solo le Regioni come enti autonomi"
+      - "Delega ai Comuni la potestà legislativa"
+    corretta: 1
+    spiegazione: "Art. 5 Cost."
+  - domanda: "Secondo l'art. 117, c. 6, Cost., i Comuni hanno potestà regolamentare in ordine:"
+    opzioni:
+      - "Alla disciplina dell'organizzazione e dello svolgimento delle funzioni loro attribuite"
+      - "Alla materia penale"
+      - "Alla legislazione elettorale nazionale"
+      - "Ai rapporti internazionali"
+    corretta: 1
+    spiegazione: "Art. 117, c. 6, Cost."
+  - domanda: "Secondo l'art. 119 Cost., gli enti locali possono ricorrere all'indebitamento:"
+    opzioni:
+      - "Per qualsiasi spesa"
+      - "Solo per finanziare spese di investimento"
+      - "Solo per pagare gli stipendi"
+      - "Mai"
+    corretta: 2
+    spiegazione: "Art. 119, c. 6, Cost."
+  - domanda: "Il principio di sussidiarietà orizzontale (art. 118, c. 4, Cost.) prevede che gli enti pubblici:"
+    opzioni:
+      - "Favoriscano l'autonoma iniziativa dei cittadini, singoli e associati, per attività di interesse generale"
+      - "Trasferiscano tutte le funzioni alle Regioni"
+      - "Eliminino i servizi pubblici"
+      - "Affidino le funzioni solo allo Stato"
+    corretta: 1
+    spiegazione: "Art. 118, c. 4, Cost."
+  - domanda: "Lo statuto comunale entra in vigore:"
+    opzioni:
+      - "Il giorno dell'approvazione"
+      - "Decorsi 30 giorni dall'affissione all'albo pretorio"
+      - "Dopo l'approvazione del prefetto"
+      - "Dopo la pubblicazione in Gazzetta Ufficiale"
+    corretta: 2
+    spiegazione: "Art. 6, c. 5, TUEL."
+  - domanda: "Se lo statuto non ottiene i due terzi dei consiglieri assegnati, è approvato se:"
+    opzioni:
+      - "Ottiene per due volte, in sedute successive entro 30 giorni, la maggioranza assoluta dei consiglieri assegnati"
+      - "Lo approva la giunta"
+      - "Ottiene la maggioranza semplice dei presenti"
+      - "Lo approva il prefetto"
+    corretta: 1
+    spiegazione: "Art. 6, c. 4, TUEL."
+  - domanda: "Quale tra questi servizi è di competenza statale ma gestito dal Comune?"
+    opzioni:
+      - "Anagrafe e stato civile"
+      - "Polizia locale"
+      - "Trasporto scolastico"
+      - "Gestione dei parchi comunali"
+    corretta: 1
+    spiegazione: "Art. 14 TUEL: anagrafe, stato civile, servizio elettorale, leva militare e statistica, con il sindaco come ufficiale del Governo."
+  - domanda: "Il consiglio comunale ha competenza:"
+    opzioni:
+      - "Generale su tutti gli atti"
+      - "Limitata agli atti fondamentali elencati dalla legge"
+      - "Solo sulle nomine"
+      - "Solo sulle ordinanze"
+    corretta: 2
+    spiegazione: "Art. 42 TUEL."
+  - domanda: "Chi nomina gli assessori, tra cui il vicesindaco?"
+    opzioni:
+      - "Il consiglio comunale"
+      - "Il sindaco"
+      - "Il prefetto"
+      - "I cittadini con voto diretto"
+    corretta: 2
+    spiegazione: "Art. 46 TUEL: il sindaco nomina gli assessori e ne dà comunicazione al consiglio nella prima seduta."
+  - domanda: "Chi può revocare un assessore?"
+    opzioni:
+      - "Il consiglio comunale con mozione"
+      - "Il sindaco, dandone motivata comunicazione al consiglio"
+      - "Il segretario comunale"
+      - "Il prefetto"
+    corretta: 2
+    spiegazione: "Art. 46, c. 4, TUEL."
+  - domanda: "Le dimissioni del sindaco diventano efficaci e irrevocabili:"
+    opzioni:
+      - "Subito"
+      - "Decorsi 20 giorni dalla presentazione al consiglio"
+      - "Decorsi 60 giorni"
+      - "Dopo l'accettazione del consiglio"
+    corretta: 2
+    spiegazione: "Art. 53, c. 3, TUEL."
+  - domanda: "Le dimissioni di un consigliere comunale sono:"
+    opzioni:
+      - "Revocabili entro 30 giorni"
+      - "Irrevocabili e immediatamente efficaci"
+      - "Efficaci solo dopo la presa d'atto del consiglio"
+      - "Efficaci dopo 20 giorni"
+    corretta: 2
+    spiegazione: "Art. 38, c. 8, TUEL; il consiglio procede alla surroga entro 10 giorni."
+  - domanda: "Le ordinanze contingibili e urgenti per prevenire gravi pericoli all'incolumità pubblica e alla sicurezza urbana sono adottate dal sindaco:"
+    opzioni:
+      - "Come rappresentante della comunità locale (art. 50)"
+      - "Come ufficiale del Governo (art. 54)"
+      - "Come presidente del consiglio"
+      - "Su delega del prefetto ex art. 107"
+    corretta: 2
+    spiegazione: "Art. 54, c. 4, TUEL; vanno comunicate al prefetto."
+  - domanda: "Il voto contrario del consiglio su una proposta della giunta:"
+    opzioni:
+      - "Comporta sempre le dimissioni della giunta"
+      - "Non comporta l'obbligo di dimissioni"
+      - "Scioglie il consiglio"
+      - "Comporta la decadenza del sindaco"
+    corretta: 2
+    spiegazione: "Art. 52, c. 1, TUEL."
+  - domanda: "Quale di questi eventi comporta lo scioglimento del consiglio comunale?"
+    opzioni:
+      - "Le dimissioni di un assessore"
+      - "La mancata approvazione del bilancio nei termini"
+      - "Il voto contrario a una delibera di giunta"
+      - "Le dimissioni del segretario comunale"
+    corretta: 2
+    spiegazione: "Art. 141 TUEL."
+  - domanda: "Sulle proposte di deliberazione di giunta e consiglio, il parere di regolarità tecnica è espresso:"
+    opzioni:
+      - "Dal sindaco"
+      - "Dal responsabile del servizio interessato"
+      - "Dal revisore dei conti"
+      - "Dal presidente del consiglio"
+    corretta: 2
+    spiegazione: "Art. 49 TUEL; se la delibera ha riflessi su bilancio o patrimonio serve anche il parere di regolarità contabile del responsabile di ragioneria."
+  - domanda: "Chi presiede le commissioni di gara e di concorso nel Comune?"
+    opzioni:
+      - "Il sindaco"
+      - "Un assessore"
+      - "I dirigenti"
+      - "Il presidente del consiglio"
+    corretta: 3
+    spiegazione: "Art. 107, c. 3, TUEL."
+  - domanda: "Nei Comuni privi di personale con qualifica dirigenziale, le funzioni dirigenziali sono attribuite:"
+    opzioni:
+      - "Al sindaco"
+      - "Ai responsabili degli uffici o dei servizi"
+      - "Al consiglio comunale"
+      - "Al prefetto"
+    corretta: 2
+    spiegazione: "Art. 109, c. 2, TUEL."
+  - domanda: "Il segretario comunale:"
+    opzioni:
+      - "Presiede il consiglio comunale"
+      - "Partecipa con funzioni consultive e di verbalizzazione alle riunioni di consiglio e giunta"
+      - "Approva il bilancio"
+      - "Nomina i dirigenti"
+    corretta: 2
+    spiegazione: "Art. 97, c. 4, TUEL; può anche rogare i contratti dell'ente."
+  - domanda: "Il direttore generale può essere nominato nei Comuni con popolazione superiore a:"
+    opzioni:
+      - "15.000 abitanti"
+      - "50.000 abitanti"
+      - "100.000 abitanti"
+      - "250.000 abitanti"
+    corretta: 3
+    spiegazione: "Art. 108 TUEL."
+  - domanda: "Le circoscrizioni di decentramento sono obbligatorie nei Comuni con popolazione superiore a:"
+    opzioni:
+      - "15.000 abitanti"
+      - "100.000 abitanti"
+      - "250.000 abitanti"
+      - "500.000 abitanti"
+    corretta: 3
+    spiegazione: "Art. 17 TUEL. A Genova si chiamano Municipi."
+  - domanda: "Chi è il sindaco metropolitano della Città metropolitana di Genova?"
+    opzioni:
+      - "Un sindaco eletto dai consiglieri metropolitani"
+      - "Di diritto il sindaco del Comune capoluogo"
+      - "Il presidente della Regione"
+      - "Il prefetto"
+    corretta: 2
+    spiegazione: "L. 56/2014, art. 1, c. 19."
+  - domanda: "Quali sono gli organi della Città metropolitana?"
+    opzioni:
+      - "Sindaco metropolitano, consiglio metropolitano e conferenza metropolitana"
+      - "Presidente, giunta e consiglio"
+      - "Sindaco e giunta metropolitana"
+      - "Prefetto e consiglio"
+    corretta: 1
+    spiegazione: "L. 56/2014, art. 1, c. 7."
+  - domanda: "L'accordo tra Comuni per svolgere in modo coordinato funzioni e servizi determinati si chiama:"
+    opzioni:
+      - "Convenzione"
+      - "Fusione"
+      - "Circoscrizione"
+      - "Municipio"
+    corretta: 1
+    spiegazione: "Art. 30 TUEL. Consorzi (art. 31) e unioni di comuni (art. 32) sono altre forme associative."
+  - domanda: "L'ente locale costituito da due o più Comuni per l'esercizio congiunto di funzioni si chiama:"
+    opzioni:
+      - "Unione di comuni"
+      - "Comunità montana obbligatoria"
+      - "Circoscrizione"
+      - "Città metropolitana"
+    corretta: 1
+    spiegazione: "Art. 32 TUEL."
+  - domanda: "I consiglieri comunali hanno diritto di ottenere dagli uffici del Comune:"
+    opzioni:
+      - "Solo gli atti pubblicati"
+      - "Tutte le notizie e le informazioni utili all'espletamento del mandato, con obbligo di segreto nei casi previsti dalla legge"
+      - "Solo gli atti relativi alla propria commissione"
+      - "Nessuna informazione senza autorizzazione del sindaco"
+    corretta: 2
+    spiegazione: "Art. 43, c. 2, TUEL."
+  - domanda: "Nei Comuni con più di 15.000 abitanti, il sindaco può svolgere al massimo:"
+    opzioni:
+      - "Un mandato"
+      - "Due mandati consecutivi"
+      - "Tre mandati consecutivi"
+      - "Nessun limite"
+    corretta: 2
+    spiegazione: "Art. 51 TUEL, come modificato dal DL 7/2024: tre mandati consecutivi da 5.001 a 15.000 abitanti, nessun limite fino a 5.000."
+  - domanda: "Il referendum consultivo comunale è disciplinato:"
+    opzioni:
+      - "Dallo statuto comunale"
+      - "Solo dalla legge regionale"
+      - "Dalla Costituzione, art. 75"
+      - "Dal regolamento di contabilità"
+    corretta: 1
+    spiegazione: "Art. 8 TUEL: lo statuto prevede le forme di consultazione e i referendum."
+  - domanda: "Il potere sostitutivo del Governo nei confronti degli enti locali è previsto da:"
+    opzioni:
+      - "Art. 120 Cost."
+      - "Art. 5 Cost."
+      - "Art. 97 Cost."
+      - "Art. 81 Cost."
+    corretta: 1
+    spiegazione: "Art. 120, c. 2, Cost."
+  - domanda: "Quale organo adotta le delibere di approvazione dei piani urbanistici comunali?"
+    opzioni:
+      - "La giunta"
+      - "Il consiglio"
+      - "Il sindaco"
+      - "Il dirigente dell'urbanistica"
+    corretta: 2
+    spiegazione: "Art. 42, c. 2, lett. b), TUEL: piani territoriali e urbanistici sono atti fondamentali del consiglio."
+  - domanda: "Il presidente del consiglio comunale, nei Comuni sopra i 15.000 abitanti, è:"
+    opzioni:
+      - "Il sindaco di diritto"
+      - "Eletto dal consiglio tra i consiglieri"
+      - "Nominato dal prefetto"
+      - "Il segretario comunale"
+    corretta: 2
+    spiegazione: "Art. 39 TUEL."
+  - domanda: "Il vicesindaco sostituisce il sindaco:"
+    opzioni:
+      - "In caso di assenza o impedimento temporaneo"
+      - "Solo dopo le dimissioni del sindaco"
+      - "Mai"
+      - "Solo su delibera del consiglio"
+    corretta: 1
+    spiegazione: "Art. 53, c. 2, TUEL."
