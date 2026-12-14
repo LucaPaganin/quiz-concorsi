@@ -131,3 +131,243 @@ domande:
       - Ritarda un pagamento
     corretta: 2
     spiegazione: Art. 244 TUEL.
+  - domanda: "Chi approva il bilancio di previsione del Comune?"
+    opzioni:
+      - "La giunta"
+      - "Il consiglio comunale"
+      - "Il sindaco"
+      - "Il revisore dei conti"
+    corretta: 2
+    spiegazione: "Art. 42 e 151 TUEL."
+  - domanda: "Chi approva il PEG?"
+    opzioni:
+      - "Il consiglio"
+      - "La giunta"
+      - "Il responsabile finanziario"
+      - "Il segretario comunale"
+    corretta: 2
+    spiegazione: "Art. 169 TUEL."
+  - domanda: "Il bilancio di previsione degli enti locali copre un periodo di almeno:"
+    opzioni:
+      - "Un anno"
+      - "Tre anni"
+      - "Cinque anni"
+      - "La durata del mandato"
+    corretta: 2
+    spiegazione: "Art. 162 TUEL e d.lgs. 118/2011: bilancio almeno triennale."
+  - domanda: "La nota di aggiornamento al DUP si presenta entro il:"
+    opzioni:
+      - "31 luglio"
+      - "15 novembre"
+      - "31 dicembre"
+      - "30 aprile"
+    corretta: 2
+    spiegazione: "Art. 170 TUEL."
+  - domanda: "Il DUP si compone di:"
+    opzioni:
+      - "Una sezione strategica e una sezione operativa"
+      - "Una parte corrente e una in conto capitale"
+      - "Un solo prospetto di sintesi"
+      - "Il conto economico e lo stato patrimoniale"
+    corretta: 1
+    spiegazione: "Principio contabile della programmazione (all. 4/1 d.lgs. 118/2011)."
+  - domanda: "Il bilancio consolidato è approvato entro il:"
+    opzioni:
+      - "30 aprile"
+      - "31 luglio"
+      - "30 settembre"
+      - "31 dicembre"
+    corretta: 3
+    spiegazione: "Art. 233-bis TUEL e art. 18 d.lgs. 118/2011."
+  - domanda: "L'assestamento generale di bilancio è deliberato dal consiglio entro il:"
+    opzioni:
+      - "30 aprile"
+      - "31 luglio"
+      - "30 settembre"
+      - "15 novembre"
+    corretta: 2
+    spiegazione: "Art. 175, c. 8, TUEL."
+  - domanda: "Le variazioni di bilancio di competenza del consiglio possono essere deliberate, di regola, entro il:"
+    opzioni:
+      - "31 luglio"
+      - "30 settembre"
+      - "30 novembre"
+      - "31 dicembre"
+    corretta: 3
+    spiegazione: "Art. 175, c. 3, TUEL."
+  - domanda: "Il rendiconto della gestione comprende:"
+    opzioni:
+      - "Solo il conto del bilancio"
+      - "Conto del bilancio, conto economico e stato patrimoniale"
+      - "Solo lo stato patrimoniale"
+      - "Il DUP e il PEG"
+    corretta: 2
+    spiegazione: "Art. 227 TUEL."
+  - domanda: "L'accertamento è una fase:"
+    opzioni:
+      - "Della spesa"
+      - "Dell'entrata"
+      - "Del controllo di gestione"
+      - "Della revisione"
+    corretta: 2
+    spiegazione: "Art. 179 TUEL: accertamento, riscossione, versamento."
+  - domanda: "La liquidazione è una fase:"
+    opzioni:
+      - "Dell'entrata"
+      - "Della spesa"
+      - "Del bilancio consolidato"
+      - "Del dissesto"
+    corretta: 2
+    spiegazione: "Art. 184 TUEL: impegno, liquidazione, ordinazione, pagamento."
+  - domanda: "Qual è l'ordine corretto delle fasi della spesa?"
+    opzioni:
+      - "Liquidazione, impegno, pagamento, ordinazione"
+      - "Impegno, liquidazione, ordinazione, pagamento"
+      - "Ordinazione, impegno, liquidazione, pagamento"
+      - "Impegno, ordinazione, liquidazione, pagamento"
+    corretta: 2
+    spiegazione: "Artt. 183-185 TUEL."
+  - domanda: "I residui attivi sono:"
+    opzioni:
+      - "Spese impegnate e non pagate"
+      - "Entrate accertate e non riscosse"
+      - "Avanzi di amministrazione"
+      - "Fondi di riserva non utilizzati"
+    corretta: 2
+    spiegazione: "Art. 189 TUEL."
+  - domanda: "Il riaccertamento ordinario dei residui si fa:"
+    opzioni:
+      - "Ogni anno, prima del rendiconto"
+      - "Ogni cinque anni"
+      - "Solo in caso di dissesto"
+      - "Solo su richiesta della Corte dei conti"
+    corretta: 1
+    spiegazione: "Art. 228, c. 3, TUEL e art. 3, c. 4, d.lgs. 118/2011."
+  - domanda: "La determinazione di impegno di spesa diventa esecutiva:"
+    opzioni:
+      - "Con la firma del sindaco"
+      - "Con il visto di regolarità contabile attestante la copertura finanziaria"
+      - "Con la pubblicazione all'albo per 15 giorni"
+      - "Con il parere del revisore"
+    corretta: 2
+    spiegazione: "Art. 183, c. 7, TUEL."
+  - domanda: "I debiti fuori bilancio sono riconosciuti:"
+    opzioni:
+      - "Dalla giunta"
+      - "Dal consiglio"
+      - "Dal responsabile finanziario"
+      - "Dal tesoriere"
+    corretta: 2
+    spiegazione: "Art. 194 TUEL."
+  - domanda: "I prelevamenti dal fondo di riserva sono deliberati:"
+    opzioni:
+      - "Dal consiglio"
+      - "Dalla giunta"
+      - "Dal revisore"
+      - "Dal tesoriere"
+    corretta: 2
+    spiegazione: "Art. 166 TUEL."
+  - domanda: "Gli enti locali possono ricorrere all'indebitamento:"
+    opzioni:
+      - "Per qualsiasi spesa"
+      - "Solo per spese di investimento"
+      - "Solo per pagare stipendi"
+      - "Mai"
+    corretta: 2
+    spiegazione: "Art. 119, c. 6, Cost. e art. 202 TUEL."
+  - domanda: "Le entrate tributarie sono classificate nel titolo:"
+    opzioni:
+      - "1"
+      - "2"
+      - "3"
+      - "4"
+    corretta: 1
+    spiegazione: "Classificazione per titoli, d.lgs. 118/2011."
+  - domanda: "Le spese correnti sono classificate nel titolo:"
+    opzioni:
+      - "1"
+      - "2"
+      - "3"
+      - "4"
+    corretta: 1
+    spiegazione: "Titolo 1 della spesa: spese correnti; titolo 2: in conto capitale."
+  - domanda: "Le spese in conto capitale sono classificate nel titolo:"
+    opzioni:
+      - "1"
+      - "2"
+      - "4"
+      - "7"
+    corretta: 2
+    spiegazione: "Titolo 2 della spesa."
+  - domanda: "Le entrate da accensione di prestiti sono classificate nel titolo:"
+    opzioni:
+      - "3"
+      - "4"
+      - "6"
+      - "9"
+    corretta: 3
+    spiegazione: "Titolo 6 delle entrate."
+  - domanda: "La spesa è classificata, per finalità, in:"
+    opzioni:
+      - "Missioni e programmi"
+      - "Capitoli e articoli soltanto"
+      - "Tipologie e categorie"
+      - "Centri di costo"
+    corretta: 1
+    spiegazione: "D.lgs. 118/2011."
+  - domanda: "Il risultato di amministrazione si divide in quote:"
+    opzioni:
+      - "Accantonate, vincolate, destinate agli investimenti e libere"
+      - "Correnti e capitali"
+      - "Attive e passive"
+      - "Ordinarie e straordinarie"
+    corretta: 1
+    spiegazione: "Art. 187 TUEL."
+  - domanda: "Se il bilancio non è approvato e manca anche l'autorizzazione all'esercizio provvisorio, l'ente è in:"
+    opzioni:
+      - "Dissesto"
+      - "Gestione provvisoria"
+      - "Riequilibrio pluriennale"
+      - "Commissariamento automatico"
+    corretta: 2
+    spiegazione: "Art. 163, c. 2, TUEL."
+  - domanda: "Durante l'esercizio provvisorio il limite dei dodicesimi NON si applica:"
+    opzioni:
+      - "Alle spese non frazionabili, come gli stipendi"
+      - "A nessuna spesa"
+      - "Alle spese per consulenze"
+      - "Alle spese di rappresentanza"
+    corretta: 1
+    spiegazione: "Art. 163, c. 5, TUEL."
+  - domanda: "I revisori dei conti degli enti locali durano in carica:"
+    opzioni:
+      - "1 anno"
+      - "3 anni"
+      - "5 anni"
+      - "Per tutto il mandato del sindaco"
+    corretta: 2
+    spiegazione: "Art. 235 TUEL."
+  - domanda: "I revisori dei conti degli enti locali sono scelti:"
+    opzioni:
+      - "Dal sindaco"
+      - "Mediante estrazione a sorte da un elenco tenuto dal Ministero dell'interno"
+      - "Dalla giunta tra i propri componenti"
+      - "Dalla Corte dei conti"
+    corretta: 2
+    spiegazione: "Art. 16, c. 25, DL 138/2011."
+  - domanda: "In caso di dissesto, la gestione dei debiti pregressi è affidata a:"
+    opzioni:
+      - "La giunta"
+      - "L'organo straordinario di liquidazione"
+      - "Il revisore"
+      - "Il tesoriere"
+    corretta: 2
+    spiegazione: "Art. 252 TUEL."
+  - domanda: "Il servizio di tesoreria consiste in particolare in:"
+    opzioni:
+      - "Riscossione delle entrate e pagamento delle spese"
+      - "Approvazione del bilancio"
+      - "Controllo di regolarità amministrativa"
+      - "Nomina dei revisori"
+    corretta: 1
+    spiegazione: "Art. 209 TUEL."

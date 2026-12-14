@@ -123,3 +123,243 @@ domande:
       - Illimitata
     corretta: 2
     spiegazione: Art. 41 DPR 445/2000; quelli su stati non modificabili hanno validità illimitata.
+  - domanda: "Secondo la L. 241/1990, per 'documento amministrativo' si intende:"
+    opzioni:
+      - "Solo gli atti firmati dal sindaco"
+      - "Ogni rappresentazione grafica, fotocinematografica, elettromagnetica o di qualunque altra specie del contenuto di atti, detenuti da una PA e concernenti attività di pubblico interesse"
+      - "Solo i provvedimenti finali"
+      - "Solo gli atti pubblicati all'albo"
+    corretta: 2
+    spiegazione: "Art. 22, c. 1, lett. d), L. 241/1990."
+  - domanda: "Sono 'controinteressati' nell'accesso documentale:"
+    opzioni:
+      - "Tutti i dipendenti dell'ufficio"
+      - "I soggetti che dall'esercizio dell'accesso vedrebbero compromesso il loro diritto alla riservatezza"
+      - "I consiglieri comunali"
+      - "I giornalisti"
+    corretta: 2
+    spiegazione: "Art. 22, c. 1, lett. c), L. 241/1990."
+  - domanda: "Nell'accesso documentale, i controinteressati possono presentare motivata opposizione entro:"
+    opzioni:
+      - "5 giorni"
+      - "10 giorni"
+      - "30 giorni"
+      - "60 giorni"
+    corretta: 2
+    spiegazione: "DPR 184/2006, art. 3."
+  - domanda: "Le istanze di accesso preordinate a un controllo generalizzato dell'operato della PA:"
+    opzioni:
+      - "Sono sempre ammesse con l'accesso documentale"
+      - "Non sono ammissibili come accesso documentale"
+      - "Vanno rivolte al prefetto"
+      - "Sono ammesse solo per i residenti"
+    corretta: 2
+    spiegazione: "Art. 24, c. 3, L. 241/1990. Per un controllo diffuso esiste l'accesso civico generalizzato."
+  - domanda: "Quando il documento serve a curare o difendere i propri interessi giuridici, l'accesso:"
+    opzioni:
+      - "È sempre negato"
+      - "Deve comunque essere garantito (accesso difensivo)"
+      - "È ammesso solo su ordine del giudice"
+      - "È ammesso solo per gli avvocati"
+    corretta: 2
+    spiegazione: "Art. 24, c. 7, L. 241/1990; per i dati sensibili e giudiziari si applicano limiti più stretti."
+  - domanda: "L'accesso documentale non può essere negato quando:"
+    opzioni:
+      - "È sufficiente fare ricorso al potere di differimento"
+      - "Il richiedente non è residente"
+      - "Il documento è stato protocollato"
+      - "La richiesta è verbale"
+    corretta: 1
+    spiegazione: "Art. 24, c. 4, L. 241/1990."
+  - domanda: "L'esame dei documenti nell'accesso documentale è:"
+    opzioni:
+      - "Gratuito"
+      - "Soggetto a marca da bollo"
+      - "A pagamento secondo tariffa"
+      - "Consentito solo con avvocato"
+    corretta: 1
+    spiegazione: "Art. 25, c. 1, L. 241/1990; il rilascio di copia è subordinato al rimborso del costo di riproduzione."
+  - domanda: "Contro il diniego di accesso agli atti di un ente locale, in alternativa al TAR, ci si può rivolgere:"
+    opzioni:
+      - "Al difensore civico competente"
+      - "Al Garante privacy"
+      - "All'ANAC"
+      - "Alla Corte dei conti"
+    corretta: 1
+    spiegazione: "Art. 25, c. 4, L. 241/1990; per le amministrazioni statali è competente la Commissione per l'accesso."
+  - domanda: "L'istanza di accesso civico semplice va presentata:"
+    opzioni:
+      - "Al responsabile della prevenzione della corruzione e della trasparenza (RPCT)"
+      - "Al sindaco"
+      - "Al Garante privacy"
+      - "Al TAR"
+    corretta: 1
+    spiegazione: "Art. 5, c. 3, d.lgs. 33/2013."
+  - domanda: "Quale atto ha introdotto l'accesso civico generalizzato (FOIA)?"
+    opzioni:
+      - "L. 241/1990"
+      - "D.lgs. 97/2016"
+      - "L. 190/2012"
+      - "DPR 445/2000"
+    corretta: 2
+    spiegazione: "Il d.lgs. 97/2016 ha modificato il d.lgs. 33/2013."
+  - domanda: "Quale tra questi è un limite di interesse PRIVATO all'accesso civico generalizzato (art. 5-bis d.lgs. 33/2013)?"
+    opzioni:
+      - "La sicurezza nazionale"
+      - "La protezione dei dati personali"
+      - "La politica monetaria"
+      - "Le relazioni internazionali"
+    corretta: 2
+    spiegazione: "Gli altri interessi privati sono la libertà e segretezza della corrispondenza e gli interessi economici e commerciali, compresi proprietà intellettuale e segreti commerciali."
+  - domanda: "Quale tra questi è un limite di interesse PUBBLICO all'accesso civico generalizzato?"
+    opzioni:
+      - "La segretezza della corrispondenza"
+      - "Gli interessi commerciali di un'impresa"
+      - "La sicurezza pubblica e l'ordine pubblico"
+      - "Il diritto d'autore"
+    corretta: 3
+    spiegazione: "Art. 5-bis, c. 1, d.lgs. 33/2013."
+  - domanda: "Nel riesame dell'accesso civico, se la richiesta riguarda dati personali, l'RPCT sente:"
+    opzioni:
+      - "L'ANAC"
+      - "Il Garante per la protezione dei dati personali, che si pronuncia entro 10 giorni"
+      - "Il prefetto"
+      - "Il TAR"
+    corretta: 2
+    spiegazione: "Art. 5, c. 7, d.lgs. 33/2013."
+  - domanda: "Il principio di trasparenza è definito dal d.lgs. 33/2013 come:"
+    opzioni:
+      - "Accessibilità totale dei dati e documenti detenuti dalle PA"
+      - "Segretezza degli atti interni"
+      - "Pubblicazione solo dei bilanci"
+      - "Accesso riservato ai consiglieri"
+    corretta: 1
+    spiegazione: "Art. 1, c. 1, d.lgs. 33/2013."
+  - domanda: "I dati pubblicati obbligatoriamente in 'Amministrazione trasparente':"
+    opzioni:
+      - "Non possono essere riutilizzati"
+      - "Sono pubblici e chiunque ha diritto di conoscerli, fruirne gratuitamente, utilizzarli e riutilizzarli"
+      - "Possono essere letti solo dai residenti"
+      - "Sono consultabili solo previa registrazione"
+    corretta: 2
+    spiegazione: "Art. 3 e art. 7 d.lgs. 33/2013."
+  - domanda: "Chi vigila sul rispetto degli obblighi di pubblicazione del d.lgs. 33/2013?"
+    opzioni:
+      - "Il Garante privacy"
+      - "L'ANAC"
+      - "La Corte dei conti"
+      - "Il Ministero dell'interno"
+    corretta: 2
+    spiegazione: "Art. 45 d.lgs. 33/2013; all'interno dell'ente controlla l'RPCT (art. 43)."
+  - domanda: "La dichiarazione sostitutiva dell'atto di notorietà (art. 47 DPR 445/2000) riguarda:"
+    opzioni:
+      - "Solo i fatti elencati all'art. 46"
+      - "Stati, qualità personali e fatti a diretta conoscenza dell'interessato non compresi nell'elenco dell'art. 46"
+      - "Solo i dati sanitari"
+      - "Solo i titoli di studio"
+    corretta: 2
+    spiegazione: "Art. 47 DPR 445/2000."
+  - domanda: "Quale tra questi può essere oggetto di dichiarazione sostitutiva di certificazione (art. 46 DPR 445/2000)?"
+    opzioni:
+      - "Il titolo di studio"
+      - "Un certificato medico"
+      - "Un marchio CE"
+      - "Un brevetto"
+    corretta: 1
+    spiegazione: "Art. 46 DPR 445/2000; certificati medici e sanitari, di origine e conformità CE, marchi e brevetti non si possono sostituire (art. 49)."
+  - domanda: "La firma su una dichiarazione sostitutiva da presentare alla PA:"
+    opzioni:
+      - "Va sempre autenticata dal notaio"
+      - "Non è soggetta ad autenticazione se apposta davanti al dipendente addetto o se l'istanza è accompagnata da copia del documento d'identità"
+      - "Va autenticata dal sindaco"
+      - "Non serve"
+    corretta: 2
+    spiegazione: "Art. 38, c. 3, DPR 445/2000."
+  - domanda: "Le PA sono tenute ad acquisire d'ufficio le informazioni oggetto di dichiarazione sostitutiva:"
+    opzioni:
+      - "Mai"
+      - "Quando sono in possesso di altre PA, previa indicazione da parte dell'interessato dell'amministrazione competente"
+      - "Solo su ordine del giudice"
+      - "Solo se l'interessato paga i diritti"
+    corretta: 2
+    spiegazione: "Art. 43 DPR 445/2000."
+  - domanda: "La mancata accettazione di un'autocertificazione da parte del dipendente pubblico costituisce:"
+    opzioni:
+      - "Un comportamento legittimo"
+      - "Violazione dei doveri d'ufficio"
+      - "Un reato di peculato"
+      - "Un caso di silenzio-assenso"
+    corretta: 2
+    spiegazione: "Art. 74, c. 1, DPR 445/2000."
+  - domanda: "Ai sensi del CAD, il documento informatico sottoscritto con firma digitale ha l'efficacia:"
+    opzioni:
+      - "Di una semplice fotocopia"
+      - "Della scrittura privata (art. 2702 c.c.)"
+      - "Di un atto pubblico notarile"
+      - "Nessuna efficacia probatoria"
+    corretta: 2
+    spiegazione: "Art. 20, c. 1-bis, e art. 21 d.lgs. 82/2005."
+  - domanda: "Lo SPID è:"
+    opzioni:
+      - "Il sistema pubblico di identità digitale"
+      - "Il sistema di pagamento della PA"
+      - "Il protocollo informatico"
+      - "La posta elettronica certificata"
+    corretta: 1
+    spiegazione: "D.lgs. 82/2005, art. 64. I pagamenti verso la PA passano invece da pagoPA."
+  - domanda: "Il domicilio digitale è:"
+    opzioni:
+      - "L'indirizzo di residenza anagrafica"
+      - "Un indirizzo elettronico (PEC o servizio qualificato di recapito) valido per le comunicazioni con valore legale"
+      - "Il sito internet del Comune"
+      - "L'account social del cittadino"
+    corretta: 2
+    spiegazione: "Art. 1, c. 1, lett. n-ter), e art. 3-bis d.lgs. 82/2005."
+  - domanda: "La piattaforma per i pagamenti elettronici verso la PA si chiama:"
+    opzioni:
+      - "pagoPA"
+      - "SPID"
+      - "MePA"
+      - "inPA"
+    corretta: 1
+    spiegazione: "Art. 5 d.lgs. 82/2005."
+  - domanda: "La protocollazione dei documenti in entrata nella PA serve a:"
+    opzioni:
+      - "Attestarne in modo certo la ricezione, con data e numero"
+      - "Renderli segreti"
+      - "Cancellarli dopo 30 giorni"
+      - "Pubblicarli automaticamente all'albo"
+    corretta: 1
+    spiegazione: "DPR 445/2000, artt. 53 ss. (registrazione di protocollo)."
+  - domanda: "Chi può presentare istanza di accesso civico generalizzato?"
+    opzioni:
+      - "Solo i cittadini italiani maggiorenni"
+      - "Chiunque, senza limitazioni di legittimazione soggettiva"
+      - "Solo i residenti"
+      - "Solo le associazioni"
+    corretta: 2
+    spiegazione: "Art. 5, c. 3, d.lgs. 33/2013: non richiede motivazione."
+  - domanda: "I dati pubblicati per obbligo di trasparenza, scaduto il termine di pubblicazione:"
+    opzioni:
+      - "Vanno conservati in un archivio pubblico per sempre"
+      - "Restano comunque accessibili tramite accesso civico generalizzato"
+      - "Non sono più conoscibili in alcun modo"
+      - "Passano al Garante privacy"
+    corretta: 2
+    spiegazione: "Art. 8, c. 3, d.lgs. 33/2013."
+  - domanda: "Il differimento dell'accesso documentale:"
+    opzioni:
+      - "È vietato"
+      - "È ammesso quando la conoscenza del documento potrebbe impedire o ostacolare l'azione amministrativa, indicandone la durata"
+      - "Equivale a un diniego definitivo"
+      - "Può durare solo 24 ore"
+    corretta: 2
+    spiegazione: "Art. 9 DPR 184/2006 e art. 24, c. 4, L. 241/1990."
+  - domanda: "Il diritto di accesso dei consiglieri comunali è disciplinato da:"
+    opzioni:
+      - "Art. 43 TUEL"
+      - "Art. 22 L. 241/1990 soltanto"
+      - "Art. 5 d.lgs. 33/2013"
+      - "Art. 15 GDPR"
+    corretta: 1
+    spiegazione: "È più ampio dell'accesso documentale: comprende tutte le notizie utili al mandato."
